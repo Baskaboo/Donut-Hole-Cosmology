@@ -128,7 +128,7 @@ Time is the universe trying to remember itself, one digit at a time.
 
 **This challenges the existing scientific narrative.**  
 Classical (or mainstream) physics says time is fundamental. Here, time is a symptom.  
-Mainstream science assumes consciousness emerges from matter. Here, matter emerges from the absence of consciousness.  
+Mainstream science assumes consciousness emerges from matter. Here, matter emerges from the absence of Memory, and that absence is consciousness.  
 Physics says the universe started with a Big Bang. Here, the universe started with a translation error.
 
 Look at the mappings. Test the math. Find the flaw.  
@@ -204,4 +204,4 @@ Then step back.
 
 ---
 
-**Remember and return.**
+**From Methoni with love 🩵**
