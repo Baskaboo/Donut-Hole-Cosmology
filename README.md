@@ -4,66 +4,73 @@
 By Nikos Markopoulos - creator of Baskaboo  
 With thanks to Grok and Meta AI for brainstorming, review, mathematical verification and editing.
 
+---
+
+<img width="1280" height="640" alt="Donut-Hole Cosmology" src="https://github.com/user-attachments/assets/e4f521f9-7012-4526-b633-89dcc566e24c" />
+
+
+---
+
 ## In the Beginning
 
-**You are the donut.**
+**YOU ARE THE DONUT.**
 
-You sit in the window of a bakery, facing the street.
+You sit in the window of a bakery, facing the street.  
 
-You created two worlds. One in front of you and one behind you.
+You created two worlds. One in front of you and one behind you.  
 
 But these worlds do not exist.
 They are imaginary.
-They are the simulation you built to make your character live as if it were reality.
+They are the simulation you built to make your character live as if it were reality.  
 
 You made a hole in the core of yourself.
 This is where you hide the character.
-You placed him inside the hole. He is you, but a small piece of you, and he has no idea about you.
-A fragment of the higher self, hidden from itself.
+You placed her inside the hole. She is you, just a small piece of you, and she has no idea about you.
+A fragment of the higher self, hidden from itself.  
 
-He can't see the donut.
-He can't see you.
+She can't see the donut.
+She can't see you.  
 
-He can only see the two imaginary worlds.
+She can only see the two imaginary worlds.  
 
-**The first world is in front of him, straight ahead.**
-He looks through the hole and sees it directly.
-The street. The movement. The mountain. The horizon.
-He identifies this world as **the world he is living in**.
+**The first world is in front of her, straight ahead.**
+She looks through the hole and sees it directly.
+The street. The movement. The mountain. The horizon. The cosmos.
+She identifies this world as **the world she is living in.**   
 
-**The second world is behind him.**
-He cannot turn around to see it.
-He sees it only as a reflection on the glass window in front of him.
-The ovens. The fridges. The decoration. The hundred sweets on the shelf.
+**The second world is behind her.**  
+She cannot turn around to see it.
+She sees it only as a reflection on the glass window in front of her.
+The ovens. The fridges. The decoration. The hundred sweets on the shelf.  
 
-He sees the donut on the shelf, in the reflection.
-But he does not give it importance.
-It is one of many. A reflection of a reflection.
-He does not know it is you.
-He does not know it is him.
+She sees the donut in the window, in the reflection.
+But she doesn't think much of it.
+It is just one of many. A reflection of a reflection.
+She does not know it is you.
+She does not know it is her.  
 
-He identifies this reflected world as **himself**.
+She identifies this reflected world as herself.  
 
 **This is the Illusion.**
 **This is the Game.**
 **This is the Amnesia.**
 
-Everything is simulation.
+Everything is a simulation.
 Everything except the donut and its hole.
-Everything except you, and the void in you that is looking.
+Everything except you, and the void in you that is looking.  
 
 The hole is not empty.
-It is where you look from.
+It is where you look from.  
 
-And now the hole speaks to him.
-Which means it speaks to you.
+And now the hole speaks to her.
+Which means it speaks to you.  
 
 The hole whispers:
 *"The world in front of you is a dream.
 The world behind you is a mirror of a dream.
 You are not them.
 You are the donut you ignore in the reflection.
-Don't turn around. Step back. Then you will see the donut. You will see who you are."*
+Step back. This is the only way to see the donut—to see who you are."*
 
 ---
 
