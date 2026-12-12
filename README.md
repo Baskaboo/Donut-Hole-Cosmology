@@ -170,25 +170,27 @@ Then step back.
 
 ### READ THE BOOK
 
-Start here:
-
-**[00 — Introduction: How to Read This Book](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/00_INTRODUCTION.md)**. 
-*How to read this book. One mechanism, five views. Read this first, or the five chapters will look unrelated.*
+**[00 — Introduction: How to Read This Book](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/00_INTRODUCTION.md)**  
+*Five models. Each one claims: "I am the mechanism of reality." The Donut says it is the story. The Equation says it is the math. The Lab says it is the physics. The Code says it is the information. The Archetype says it is the origin. Read this first — or you will think they are fighting. They are not. They are the same machine, fighting to be seen.*
 
 **[01 — For Everyone: The Donut](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/01_FOR_EVERYONE.md)**  
-*The story. You are the donut. You cut a hole in yourself to live inside it. No math. If you understand this chapter, you understand everything else.*
+*They taught you a donut is just a donut. What if it is the model of everything? You are the donut. You cut a hole in yourself to live inside it — and you forgot you did it. That hole is why you feel something is missing. That hole is why you search. That hole is why you remember. No math. No physics. Just the story — and if this story is true, it is not a story. It is the mechanism.*
 
 **[02 — For the Mathematician: The Simulation](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/02_FOR_THE_MATHEMATICIAN.md)**  
-*The proof. Why φ² = φ + 1 can never close, what is left over, and why that leftover gets smaller every cycle. Equations only.*
+*They taught you φ² = φ + 1 is a simple math equation. What if it is something much more important? What if it is the equation of how reality works — and because it never closes, it produces time and our evolution? Something is always left over. That leftover is not an error. It is the engine. Here is the proof. No stories. Only equations. If this equation is the mechanism, then everything else is just its shadow.*
 
 **[03 — For the Lab: The Physics](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/03_FOR_THE_LAB.md)**  
-*The test. What to measure in the lab to prove or kill this theory. If the mass defect does not shrink, the theory falls.*
+*They taught you physics is about particles and forces. What if physics is about one mechanism, repeating itself at every scale? What if the same gap that makes you forget — also makes atoms hold together, stars burn, and the universe expand? Here is what to measure, where to look, and what would kill the theory in one experiment. If the lab confirms it, the story and the math were just introductions. This is the real machine.*
 
 **[04 — For the Machine: The Information](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/04_FOR_THE_MACHINE.md)**  
-*The code. How to build a codec that loses less information every cycle. If you can program it, you can test it.*
+*They taught you a computer loses information when it rounds a number. What if reality is a computer — and that loss is not a bug, it is consciousness itself? What if every bit that is lost becomes a moment of experience? Here is the code. Build a codec that remembers its past. If you can program it, you can test it. If the code runs, then the donut, the equation, and the physics were just metaphors for this.*
 
 **[05 — For the Researcher: The Archetype](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/05_FOR_THE_RESEARCHER.md)**  
-*The origin. How Baskaboo found the same four-part pattern in philosophy, physics, math, religion, marketing, mythology, psychology, and business — by behavior, not by appearance. And why it stopped expanding to make the code strict.*
+*They taught you philosophy, religion, marketing, mythology, psychology, and business are different fields. What if they are all the same code, wearing different clothes? How did the same four-part pattern show up everywhere — with the same behavior, in every domain — by coincidence? Or is this the operating system of everything, and all the others are just its apps? Here is where Baskaboo began, how it was found, and why the expansion stopped to make the code strict. If this is true, the other four models are just versions of this one.*
+
+---
+
+**All of this is the same model. The same mechanism. Five different views of the same mechanism of how reality works.**
 
 ---
 
