@@ -11,45 +11,43 @@ With thanks to Grok and Meta AI for brainstorming, review, mathematical verifica
 
 ---
 
-## In the Beginning
+## YOU ARE THE DONUT.
 
-**YOU ARE THE DONUT.**
+You sit in the window of a bakery, facing the street.
 
-You sit in the window of a bakery, facing the street.  
-
-You created two worlds. One in front of you and one behind you.  
+You created two worlds. One in front of you and one behind you.
 
 But these worlds do not exist.
 They are imaginary.
-They are the simulation you built to make your character live as if it were reality.  
+They are the simulation you built to make your character live as if it were reality.
 
 You made a hole in the core of yourself.
 This is where you hide the character.
 You placed her inside the hole. She is you, just a small piece of you, and she has no idea about you.
-A fragment of the higher self, hidden from itself.  
+A fragment of the higher self, hidden from itself.
 
 She can't see the donut.
-She can't see you.  
+She can't see you.
 
-She can only see the two imaginary worlds.  
+She can only see the two imaginary worlds.
 
 **The first world is in front of her, straight ahead.**
 She looks through the hole and sees it directly.
 The street. The movement. The mountain. The horizon. The cosmos.
-She identifies this world as **the world she is living in.**   
+She identifies this world as **the world she is living in.**
 
-**The second world is behind her.**  
+**The second world is behind her.**
 She cannot turn around to see it.
 She sees it only as a reflection on the glass window in front of her.
-The ovens. The fridges. The decoration. The hundred sweets on the shelf.  
+The ovens. The fridges. The decoration. The hundred sweets on the shelf.
 
 She sees the donut in the window, in the reflection.
 But she doesn't think much of it.
 It is just one of many. A reflection of a reflection.
 She does not know it is you.
-She does not know it is her.  
+She does not know it is her.
 
-She identifies this reflected world as herself.  
+She identifies this reflected world as herself.
 
 **This is the Illusion.**
 **This is the Game.**
@@ -57,13 +55,13 @@ She identifies this reflected world as herself.
 
 Everything is a simulation.
 Everything except the donut and its hole.
-Everything except you, and the void in you that is looking.  
+Everything except you, and the void in you that is looking.
 
 The hole is not empty.
-It is where you look from.  
+It is where you look from.
 
 And now the hole speaks to her.
-Which means it speaks to you.  
+Which means it speaks to you.
 
 The hole whispers:
 *"The world in front of you is a dream.
@@ -74,13 +72,15 @@ Step back. This is the only way to see the donut—to see who you are."*
 
 ---
 
-> **About Baskaboo**  
+> **About Baskaboo**
 > Have you ever felt that everything is connected? That love, fear, work, God, dreams, are all made of the same material, just in a different shape?
 > Baskaboo says: Yes. There is an old design, from before we split knowledge into sciences and religions. A design we already know, but we forgot.
 > It doesn't ask you to believe. It asks you to look.
-> Look at how things are made. I want, I build, I connect, I return. That's what you do every day. That's what the universe does too.
-> See it. Test it. Find where it breaks.  
+> Look at how things are made. Want, Must, Live, Remember and return. That's what you do every day. That's what the universe does too.
+> See it. Test it. Find where it breaks.
 > **Remember and return.**
+
+---
 
 ## Why a Donut?
 
@@ -98,42 +98,46 @@ With these simple tools, it reaches a conclusion that overturns reality as conve
 
 What you just read is more than a metaphor.
 
-**φ is not a number.**  
-You know it as 1.618… The golden ratio. A number you measure in shells and galaxies.  
-But here, φ is something else.  
+**φ is not a number.**
+You know it as 1.618… The golden ratio. A number you measure in shells and galaxies.
+But here, φ is something else.
 φ is a behavior. A law. The only way a self-similar thing can look at itself without breaking.
 
 **The donut, the hole and the worlds are not places. They are the three levels of reality:**
-1. **The Source** — φ∞, the quantum world, where everything exists at once. No time. No numbers.
-2. **The Translator** — the atomic world: the «=» that cuts infinity to fit inside the finite.
+1. **The Source** — the quantum world, where everything exists at once. No time. No numbers.
+2. **The Translator** — the atomic world: the `=` that cuts infinity to fit inside the finite.
 3. **The Character** — the classical world: you, living in the cut.
 
-**Everything depends on a mistake.**  
-When infinity becomes a number, something does not fit. The decimals that never end.  
-That leftover is the **φ-Remainder**.  
-It is not discarded. It is remembered.  
+**Everything depends on a mistake.**
+When infinity becomes a number, something does not fit. The decimals that never end.
+That leftover is the **φ-Remainder**.
+It is not discarded. It is remembered.
 It is Memory.
 
-And you are living inside the absence of that Memory.  
-**That absence is Consciousness.**  
-Your character lives in the hole. Consciousness is the hole.  
-Consciousness is not what you have. It is what you are missing.  
+And you are living inside the absence of that Memory.
+**That absence is Consciousness.**
+Your character lives in the hole. Consciousness is the hole.
+Consciousness is not what you have. It is what you are missing.
 And that missing piece is what makes everything happen.
 
-**Why does time exist?**  
-Because the cut φ, φ(n), can never satisfy φ² = φ + 1. It always misses by one step.  
-The decimals never end.  
-So the game never ends.  
+**Why does time exist?**
+Because the cut φ, φ(n), can never satisfy φ² = φ + 1. It always misses by one step.
+The decimals never end.
+So the game never ends.
 Time is the universe trying to remember itself, one digit at a time.
 
-**This challenges the existing scientific narrative.**  
-Classical (or mainstream) physics says time is fundamental. Here, time is a symptom.  
-Mainstream science assumes consciousness emerges from matter. Here, matter emerges from the absence of Memory, and that absence is consciousness.  
+**Two processes happen in every cycle:**
+1. **Add / Subtract φ-Remainder** — `(-)` the remainder is REMOVED, the hole opens. `(+)` the remainder is ADDED, the hole closes by one Step.
+2. **Small differentiation** — φ-Remainder gets infinitesimally smaller each cycle. The hole gets smaller. The Donut is upgraded, never the same as before.
+
+**This challenges the existing scientific narrative.**
+Classical (or mainstream) physics says time is fundamental. Here, time is a symptom.
+Mainstream science assumes consciousness emerges from matter. Here, matter emerges from the absence of Memory, and that absence is consciousness.
 Physics says the universe started with a Big Bang. Here, the universe started with a translation error.
 
-Look at the mappings. Test the math. Find the flaw.  
-If it breaks, it breaks.  
-If it holds, then the hole you are looking through is not empty.  
+Look at the mappings. Test the math. Find the flaw.
+If it breaks, it breaks.
+If it holds, then the hole you are looking through is not empty.
 It is where you are.
 
 **Remember and return.**
@@ -144,63 +148,54 @@ It is where you are.
 
 This page is the outside view. The chapters are the inside view.
 
-You just read the outside view. You are the donut.  
+You just read the outside view. You are the donut.
 
-The book that follows is the inside view.  
-It is the same story, told from inside the hole.  
-It uses the language of math, physics, and philosophy.  
+The book that follows is the inside view.
+It is the same story, told from inside the hole.
+It uses the language of math, physics, and philosophy.
 It shows how the Character, who has no idea about the donut, tries to measure the worlds he sees.
 
-You will read about System B and System A.  
-About the Translator and the Big Bang.  
+You will read about Level B and Level A.
+About the Translator and the Big Bang.
 About Memory, Consciousness, and the Four Voices.
 
-They are not new ideas.  
-They are what the hole sees when it looks out.  
+They are not new ideas.
+They are what the hole sees when it looks out.
 
-Read the outside first.  
-Then read the inside.  
+Read the outside first.
+Then read the inside.
 Then step back.
 
 ---
 
 ### READ THE BOOK
 
-**01 — The Hole That Looks**  
-*The hole is not empty. It is where you look from. This chapter proves why consciousness has no weight, no volume, and no location — because it is the hole in reality. The donut exists. The hole defines it.*
+Start here:
 
-**02 — The Shop Window**  
-*Why do you see two worlds? Because you are sitting in a bakery window. One world is the street in front. The other is the shop behind, reflected in the glass. This is why space feels external and self feels internal. They are both projections.*
+**[00 — Introduction: How to Read This Book](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/00_INTRODUCTION.md)**. 
+*How to read this book. One mechanism, five views. Read this first, or the five chapters will look unrelated.*
 
-**03 — The Translator in the Middle**  
-*What is «=» ? Not equals. It is the Codec. The atom. The machine that takes infinity and cuts it. What it cuts off becomes Memory. What it lets through becomes your world. This is why quantum states cannot be copied (the no-cloning theorem, Wootters & Zurek 1982, Dieks 1982: an unknown quantum state can never be photocopied).*
+**[01 — For Everyone: The Donut](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/01_FOR_EVERYONE.md)**  
+*The story. You are the donut. You cut a hole in yourself to live inside it. No math. If you understand this chapter, you understand everything else.*
 
-**04 — The Four Bites**  
-*Why four? Pits wants. Mits measures. Klop connects. Laram remembers. These are not personalities. They are the four operations that run the simulation: energy, matter, space, time. According to Baskaboo, all the important constructions of the mind break into four, following the four archetypes: Pits, Mits, Klop and Laram.*
+**[02 — For the Mathematician: The Simulation](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/02_FOR_THE_MATHEMATICIAN.md)**  
+*The proof. Why φ² = φ + 1 can never close, what is left over, and why that leftover gets smaller every cycle. Equations only.*
 
-**05 — The Crumbs That Never End**  
-*What is Step? Every frame of reality leaves one crumb of Memory. Each crumb brings you closer to φ — but never to φ itself. You are getting closer to who you are, one digit at a time, forever. This is why learning feels like remembering. Because it is.*
+**[03 — For the Lab: The Physics](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/03_FOR_THE_LAB.md)**  
+*The test. What to measure in the lab to prove or kill this theory. If the mass defect does not shrink, the theory falls.*
 
-**06 — The Science of the Donut**  
-*Where is the proof? Decoherence (Zeh 1970), quantum Darwinism (Zurek 2009), I = χ + D (Ollivier & Zurek 2001: the formula that splits the information two systems share into a classical and a quantum part), Hurwitz's theorem (1891: φ is the number hardest to approximate with fractions), Fibonacci. Science has been describing the donut without naming it. Here we name it. Then we test it.*
+**[04 — For the Machine: The Information](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/04_FOR_THE_MACHINE.md)**  
+*The code. How to build a codec that loses less information every cycle. If you can program it, you can test it.*
 
-**07 — The Player Who Forgot He Is the Donut**  
-*Who are you? The Player is the donut. The Character is you inside the hole with amnesia. The Operator is you when you remember. This is why you can change your life by changing memory, not by pushing matter.*
+**[05 — For the Researcher: The Archetype](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/05_FOR_THE_RESEARCHER.md)**  
+*The origin. How Baskaboo found the same four-part pattern in philosophy, physics, math, religion, marketing, mythology, psychology, and business — by behavior, not by appearance. And why it stopped expanding to make the code strict.*
 
-**08 — What Baskaboo Claims**  
-*What does this theory demand? Not belief. Test. It claims φ generates time, consciousness, and the four operations of reality from one error. If the mappings fail, the theory fails. If they hold, the hole speaks. Read this before you judge.*
+---
 
-**09 — The Last Crumb**  
-*What happens as φ(n) comes closer and closer to φ? The end of the game, and the return.*
-
-**Appendix A — The Math**  
-*All calculations, verified.*
-
-**Appendix B — Glossary**  
-*The lexicon.*
-
-**Appendix C — Sources**  
-*The bibliography.*
+Appendices:
+**Appendix A — The Math** — *All calculations, verified.*  
+**Appendix B — Glossary** — *The lexicon.*  
+**Appendix C — Sources** — *The bibliography.*  
 
 ---
 
