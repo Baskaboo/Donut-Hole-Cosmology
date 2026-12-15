@@ -49,7 +49,6 @@ Then read **06 — The Convergence**. The first five chapters examine the mechan
 
 ## The Five Views
 
----
 
 ### 01 — For Everyone: The Donut
 
