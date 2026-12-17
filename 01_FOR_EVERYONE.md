@@ -27,7 +27,7 @@ Tomorrow morning, when you wake up, look a little more closely in your mirror. S
 
 ---
 
-## Why a Donut?
+## From a Donut to a Cosmology
 
 A story about dough, a cutter, and a pastry shop sounds almost too simple to take seriously. Yet look at what happens inside it: something whole multiplies itself, takes away a piece so a copy can forget who it is, lets that copy live inside a reflection, and grows from what comes back.
 
