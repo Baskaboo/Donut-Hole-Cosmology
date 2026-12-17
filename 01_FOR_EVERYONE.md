@@ -1,7 +1,7 @@
 # The Donut with the Hole
 
 By Nikos Markopoulos — creator of Baskaboo  
-Brainstorming and editing - Grok (xAI) and ChatGPT (OpenAI)
+Brainstorming and editing with Grok (xAI) and ChatGPT (OpenAI)
 
 ---
 
@@ -36,7 +36,7 @@ Donut-Hole Cosmology begins with a single claim: this same mechanism is not just
 ---
 
 
-<img width="936" height="1681" alt="Ο ντόνατ ως εαυτός — διάγραμμα κόμικ" src="https://github.com/user-attachments/assets/343553e3-b455-4b9d-8cc2-1e09e56e307f" />
+<img width="936" height="1681" alt="Donut as Self — Diagram" src="https://github.com/user-attachments/assets/343553e3-b455-4b9d-8cc2-1e09e56e307f" />
 
 
 ---
