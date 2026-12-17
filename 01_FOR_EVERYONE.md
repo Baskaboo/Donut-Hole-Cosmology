@@ -1,12 +1,7 @@
 # The Donut with the Hole
 
 By Nikos Markopoulos — creator of Baskaboo  
-Brainstorming and editing - Grok (xAI), and ChatGPT (OpenAI)
-
----
-
-<img width="936" height="1681" alt="Ο ντόνατ ως εαυτός — διάγραμμα κόμικ" src="https://github.com/user-attachments/assets/343553e3-b455-4b9d-8cc2-1e09e56e307f" />
-
+Brainstorming and editing - Grok (xAI) and ChatGPT (OpenAI)
 
 ---
 
@@ -31,6 +26,21 @@ The dough learns who it is. The donut remembers who it is.
 Tomorrow morning, when you wake up, look a little more closely in your mirror. Somewhere in the reflection, you might see the donut with the hole.
 
 ---
+
+## Why a Donut?
+
+A story about dough, a cutter, and a pastry shop sounds almost too simple to take seriously. Yet look at what happens inside it: something whole multiplies itself, takes away a piece so a copy can forget who it is, lets that copy live inside a reflection, and grows from what comes back.
+
+Donut-Hole Cosmology begins with a single claim: this same mechanism is not just a fable about a donut. It is the pattern behind how reality, time, memory, and consciousness work — from the smallest scale to the universe itself. The chapters that follow take this exact diagram and read it again through simulation, physics, information, and mathematics.
+
+---
+
+
+<img width="936" height="1681" alt="Ο ντόνατ ως εαυτός — διάγραμμα κόμικ" src="https://github.com/user-attachments/assets/343553e3-b455-4b9d-8cc2-1e09e56e307f" />
+
+
+---
+
 
 <img width="720" height="1425" alt="1" src="https://github.com/user-attachments/assets/191cced7-3b2e-44fe-872d-91e76fba19db" />
 
