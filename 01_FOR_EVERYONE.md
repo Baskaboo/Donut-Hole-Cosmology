@@ -49,3 +49,5 @@ Donut-Hole Cosmology begins with a single claim: this same mechanism is not just
 <img width="720" height="1758" alt="3" src="https://github.com/user-attachments/assets/6b051938-ea8c-4c0d-b7ba-c5f2f9e5bc2b" />
 
 ---
+
+**From Methoni with love 🩵**
