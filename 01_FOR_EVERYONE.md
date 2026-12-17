@@ -1,4 +1,3 @@
-<img width="720" height="1425" alt="1" src="https://github.com/user-attachments/assets/225df755-2bc8-4dfd-9da6-54fc65cbd85d" />
 # The Donut with the Hole
 
 By Nikos Markopoulos — creator of Baskaboo  
