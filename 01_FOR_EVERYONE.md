@@ -5,7 +5,8 @@ Brainstorming and editing - Grok (xAI), and ChatGPT (OpenAI)
 
 ---
 
-<img width="3680" height="6612" alt="Donut as Self" src="https://github.com/user-attachments/assets/a8724428-bd0e-412d-82c1-42ef07ba1937" />
+<img width="936" height="1681" alt="Ο ντόνατ ως εαυτός — διάγραμμα κόμικ" src="https://github.com/user-attachments/assets/343553e3-b455-4b9d-8cc2-1e09e56e307f" />
+
 
 ---
 
