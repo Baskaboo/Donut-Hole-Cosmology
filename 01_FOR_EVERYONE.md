@@ -1,3 +1,4 @@
+<img width="720" height="1425" alt="1" src="https://github.com/user-attachments/assets/225df755-2bc8-4dfd-9da6-54fc65cbd85d" />
 # The Donut with the Hole
 
 By Nikos Markopoulos — creator of Baskaboo  
@@ -40,6 +41,8 @@ Donut-Hole Cosmology begins with a single claim: this same mechanism is not just
 
 
 ---
+
+<img width="720" height="1425" alt="1" src="https://github.com/user-attachments/assets/1aed8104-3061-47d3-9191-eb5cac197c0a" />
 
 
 <img width="720" height="1425" alt="1" src="https://github.com/user-attachments/assets/191cced7-3b2e-44fe-872d-91e76fba19db" />
