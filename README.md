@@ -71,19 +71,17 @@ Step back. This is the only way to see the donut — to see who you are."*
 
 ---
 
-> **About Baskaboo**
->
-> Have you ever felt that everything is connected? That love, fear, work, God, dreams, are all made of the same material, just in a different shape?
->
-> Baskaboo says: Yes. There is an old design, from before we split knowledge into sciences and religions. A design we already know, but we forgot.
->
-> It doesn't ask you to believe. It asks you to look.
->
-> Look at how things are made. Want, Must, Live, Remember and Return. That's what you do every day. What if that is what the universe does too?
->
-> See it. Test it. Find where it breaks.
->
-> **Remember and Return.**
+> ## Baskaboo Inverted Reality
+> **The Other Way to Read Reality**  
+> The world shown to you as physical reality is just the upside-down reflection of the real world.  
+> What looks like inside is actually outside.  
+> What looks like up is down.  
+> What seems real is fake—and what seems fake is real.  
+> But what do you actually gain if you start thinking this way?  
+> Honestly, you probably have more to lose than to gain.  
+> You will lose the comfort of belonging to the crowd. Others will likely look at you with suspicion, denial, or even fear.  
+> You will have to accept that, in this game, you are on your own.  
+> Then again... isn't that exact price the only real reason to play?  
 
 ---
 
@@ -242,7 +240,7 @@ The central repository is one doorway into a larger network of related projects.
 | Repository | Focus |
 | --- | --- |
 | [baskaboo-core](https://github.com/Baskaboo/baskaboo-core) | Central architecture and foundational texts |
-| [baskaboo-core](https://github.com/Baskaboo/Donut-Hole-Cosmology) | How the universe creates itself from one simple ratio |
+| [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | How the universe creates itself from one simple ratio |
 | [baskaboo-4-voices](https://github.com/Baskaboo/baskaboo-4-voices) | The Four Voices and their relationships |
 | [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | Reality OS model and architecture |
 | [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | Master node — see repository for its current scope |
