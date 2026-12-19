@@ -261,5 +261,3 @@ Explore the full [Baskaboo GitHub organization](https://github.com/Baskaboo).
 ### From Methoni with love 🩵
 
 
-**From Methoni with love 🩵**
-
