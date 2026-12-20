@@ -119,7 +119,8 @@ And after the five views, one final question: Where does the mechanism lead?
 **Five views reveal a possible blueprint.**  
 **Independent tests determine whether the blueprint is real.**
 
-Perhaps you are not evolving to become something else. Perhaps you are evolving to remember what you always were.
+Perhaps you are not evolving to become something else. Perhaps you are evolving to remember what you always were.  
+**All of this is the same model. The same mechanism. Five different views of the same mechanism of how reality works.**
 
 **Remember & Return.**
 
