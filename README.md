@@ -19,7 +19,7 @@ You placed her inside the hole. She is you, just a small piece of you, and she h
 She can't see the donut. She can't see you. She can only see the two imaginary worlds.
 
 **The first world is in front of her.** She looks through the hole and sees it directly. The street. The movement. The mountain. The horizon. The cosmos.
-She identifies this world as **the world she is living in.**. 
+She identifies this world as **the world she is living in.** 
 
 **The second world is behind her.** She cannot turn around to see it. She sees it only as a reflection on the glass window in front of her. The ovens. The fridges. The decoration. The hundred sweets on the shelf.
 
