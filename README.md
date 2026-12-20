@@ -71,7 +71,7 @@ Step back. This is the only way to see the donut — to see who you are."*
 
 ---
 
-> ## Baskaboo Inverted Reality
+> ## Inverted Reality
 > **The Other Way to Read Reality**  
 > The world shown to you as physical reality is just the upside-down reflection of the real world.  
 > What looks like inside is actually outside.  
