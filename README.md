@@ -92,25 +92,25 @@ And after the five views, one final question: Where does the mechanism lead?
 
 ## READ THE BOOK
 
-### [00 — Introduction: How to Read This Book](00_INTRODUCTION.md)
-*Five views of one proposed mechanism. Read this first — it is the map.*
+### [00 — Introduction: How to Read This Book](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/00_INTRODUCTION.md)
+*Five models. Each one claims: "I am the mechanism of reality." Read this first — or you will think they are fighting. They are not.*
 
-### [01 — For Everyone: The Donut](01_FOR_EVERYONE.md)
-*You cut a hole in yourself to live inside it — and you forgot you did it. Discover the story behind the hole.*
+### [01 — For Everyone: The Donut](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/01_FOR_EVERYONE.md)
+*You cut a hole in yourself to live inside it — and you forgot you did it. That hole is why you search. No math. Just the story. If it is true, it is not a story. It is the mechanism.*
 
-### [02 — For the Mathematician: The Simulation](02_FOR_THE_MATHEMATICIAN.md)
-*What if the remainder is not a flaw, but the engine of time and evolution? Explore the mathematics behind the story.*
+### [02 — For the Mathematician: The Simulation](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/02_FOR_THE_MATHEMATICIAN.md)
+*φ² = φ + 1 is not just an equation. What if it never closes — and the leftover is the engine of time? No stories. Only equations. If this is the mechanism, everything else is its shadow.*
 
-### [03 — For the Lab: The Physics](03_FOR_THE_LAB.md)
-*Could the three worlds of physics share the same mechanism? Here is where to look, what to measure, and what could falsify the hypothesis.*
+### [03 — For the Lab: The Physics](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/03_FOR_THE_LAB.md)
+*What if the same gap that makes you forget also holds atoms together and expands the universe? Here is what to measure — and what would kill the theory. If the lab confirms it, this is the real machine.*
 
-### [04 — For the Machine: The Information](04_FOR_THE_MACHINE.md)
-*What if the information that seems to be lost is remembered and returned? Build a system that evolves through its own remainder.*
+### [04 — For the Machine: The Information](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/04_FOR_THE_MACHINE.md)
+*What if the information a computer loses when it rounds is not lost — but remembered and returned as experience? Build it. Program it. If the code runs, the rest were metaphors for this.*
 
-### [05 — For the Researcher: The Archetype](05_FOR_THE_RESEARCHER.md)
-*The archetype came first. Its applications followed. Discover how the Four Voices and their relationships became the Baskaboo code.*
+### [05 — For the Researcher: The Archetype](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/05_FOR_THE_RESEARCHER.md)
+*Philosophy, religion, marketing, mythology, psychology — different fields, or the same code in different clothes? Here is where Baskaboo began. If this is true, the other four are versions of this one.*
 
-### [06 — The Convergence: Remember & Return](06_THE_CONVERGENCE.md)
+### [06 — The Convergence: Remember & Return](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/06_THE_CONVERGENCE.md)
 *You have seen the mechanism. Now ask where it leads. Could evolution be the restoration of unity?*
 
 ---
