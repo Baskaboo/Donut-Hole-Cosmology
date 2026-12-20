@@ -126,4 +126,7 @@ Their common architecture is not, by itself, proof that the universe operates in
 Then step back.
 Perhaps you are not evolving to become something else.
 Perhaps you are evolving to remember what you always were.  
-**Remember & Return.**
+
+**Remember & Return.**  
+
+[Next: 01 — For Everyone: The Donut →](01_FOR_EVERYONE.md) 
