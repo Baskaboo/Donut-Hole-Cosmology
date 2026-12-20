@@ -3,8 +3,9 @@
 ## Why One Mechanism Needs More Than One View
 
 You saw the donut. You understood the hole. You felt the amnesia.
-Now you ask: Is it real? Does it work outside the story?
-**Look at the mechanism from more than one place at once.**
+Now you ask: Is it real? Does it work outside the story?   
+**Look at the mechanism from more than one place at once.**  
+
 ### Seeing in Half-Darkness
 
 We are looking at something in half-darkness from different angles.
