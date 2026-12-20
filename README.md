@@ -133,8 +133,8 @@ The central repository is one doorway into a larger network of related projects.
 | Repository | Focus |
 | --- | --- |
 | [baskaboo-core](https://github.com/Baskaboo/baskaboo-core) | Central architecture and foundational texts |
-| [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | How the universe creates itself from one simple ratio |
 | [baskaboo-4-voices](https://github.com/Baskaboo/baskaboo-4-voices) | The Four Voices and their relationships |
+| [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | How the universe creates itself from one simple ratio |
 | [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | Reality OS model and architecture |
 | [We-Live-In-Simulation](https://github.com/Baskaboo/We-Live-In-Simulation) | Simulation-focused exploration |
 | [Baskaboo-for-Curious-Minds](https://github.com/Baskaboo/Baskaboo-for-Curious-Minds) | A route for curious readers |
@@ -142,9 +142,9 @@ The central repository is one doorway into a larger network of related projects.
 | [Baskaboo-Disorders-and-Universe](https://github.com/Baskaboo/Baskaboo-Disorders-and-Universe) | Disorders and Universe project |
 | [baskaboo-language](https://github.com/Baskaboo/baskaboo-language) | Language and protocols |
 | [baskaboo-lab](https://github.com/Baskaboo/baskaboo-lab) | Research and experiments |
-| [baskaboo-mythos](https://github.com/Baskaboo/baskaboo-mythos) | Myth and narrative |
 | [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | Entry point, overview, and master directory of the Baskaboo ecosystem |
 | [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | Introspection and X-ray of how the Baskaboo method was built and works |
+| [baskaboo-mythos](https://github.com/Baskaboo/baskaboo-mythos) | Myth and narrative |
 | [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | Science, consciousness, and creativity through the Four Voices |
 
 The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the basis for the creation of [Baskaboo GitHub organization](https://github.com/Baskaboo).
