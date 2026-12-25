@@ -1,14 +1,10 @@
 # 02 — For the Mathematician: The Simulation
 
 *By Nikos Markopoulos - Creator of Baskaboo*  
-*with Grok and ChatGPT · Reviewed by Gemini, DeepSeek, Meta AI, and Perplexity*
+*With Grok and ChatGPT*   
+*Reviewed by Gemini, DeepSeek, Meta AI, and Perplexity*
 
 ---
-
-<img width="926" height="1699" alt="The Simulation" src="https://github.com/user-attachments/assets/ecbb2701-ed9d-4be8-8bd5-b13298844291" />
-
----
-
 
 **The story:** Player → Simulator → Codec → Simulation → Simulation Memory → Return → Next Fibonacci Step
 
@@ -75,7 +71,11 @@ Every irrational can be approximated by fractions. Hurwitz's theorem (1891) show
 It also has a special self-similarity: a part of it has the same form as the whole.
 Imagine a rectangle with long side φ and short side 1. If you cut off a square, the smaller rectangle that remains again has the golden proportion. The operation can continue without end: the size changes, the proportion stays.
 
-![Two Numbers — The unit and the golden ratio](assets/02-two-numbers.png)
+---
+
+<img width="1536" height="1024" alt="Two Numbers" src="https://github.com/user-attachments/assets/72b7fb69-1aee-4f57-abc9-b49680056a5a" />
+
+---
 
 #### Why φ and not another irrational
 
@@ -132,7 +132,11 @@ This is the transition **Player → Character**: the Player creates its simulati
 
 ## The main diagram — The Simulation
 
-![The Simulation — How φ Becomes a Finite World — and Returns](assets/02-simulation-as-self.png)
+---
+
+<img width="926" height="1699" alt="The Simulation" src="https://github.com/user-attachments/assets/013a98c1-8fa0-43e4-a26c-ac6e75f8f322" />
+
+---
 
 The diagram has three regions. Above them all stands **φ — The Player — the real self**.
 Below it spreads **Level B**: **φ² — The Simulator / Source — Backend** and **= — The Codec / Translator**, with the **Buffer / φ-Remainder (Player's Memory)**, the **(−) Cut & Fibonacci Evolution** and the **(+) Return**.
@@ -206,7 +210,11 @@ Subtracting the difference from the exact value gives the finite representation.
 **The Cut (−):** φ² − φ-Remainder = φ(n) + 1  
 **The Return (+):** φ(n) + 1 + φ-Remainder = φ²
 
-![The Cut and the Return — an exact arithmetic reconstruction](assets/02-cut-and-return.png)
+---
+
+<img width="1536" height="1024" alt="The Cut and the Return" src="https://github.com/user-attachments/assets/1bb892f3-688b-4334-980a-145cd38cb931" />
+
+---
 
 At the Big Bang, we subtract about 0.618 from 2.618 and get 2. If we add it back, we get 2.618 again.
 At the next step, n = 1, φ(1) is 2 and the φ-Remainder is negative. Subtracting a negative difference increases the value. The (−) and (+) show the operation and the direction of the transfer: the cut holds the remainder back, the return gives it back.
@@ -276,7 +284,11 @@ So Frame 2 is n = 1, Frame 3 is n = 2, and the largest black centre of Frame 1 i
 | 7 | 6 | 1.615385 | +0.002649 | 0.002649 | Tic |
 | Limit | n → ∞ | φ | 0 | 0 | — |
 
-![Fibonacci Evolution — alternating ratios and shrinking remainder magnitude](assets/02-fibonacci-tic-tac.png)
+---
+
+<img width="1536" height="1024" alt="Finobacci Evolution" src="https://github.com/user-attachments/assets/8736b698-8454-47ac-bab1-a152cb447bc2" />
+
+---
 
 Two things are clearly visible. φ(n) passes alternately below and above φ. And each time it comes closer.
 This is the **Tic-Tac** pulse: once from one side, next from the other, like the tick-tock of a clock. It is the rhythm of Cut and Return.
@@ -333,7 +345,11 @@ The Fibonacci rule splits into two simple operations.
 The first is the **Flip**: **x → −1/x**. It is a double inversion: it reverses the sign (+ ↔ −) and reverses the operation (× ↔ ÷), since 1/x is division in place of multiplication.
 The second subtracts the result from the unit: y → 1 − y.
 
-![Two Mirrors — composition of two involutions](assets/02-two-mirrors.png)
+---
+
+<img width="1536" height="1024" alt="Two Mirrors" src="https://github.com/user-attachments/assets/a4366ba4-e93f-4f78-9a5f-8aeeeed3885b" />
+
+---
 
 Each mirror is a **self-inverse operation** (in mathematics it is called an involution): if applied twice, it returns the original value. But when the two mirrors are applied one after the other, they give the Fibonacci rule:
 
