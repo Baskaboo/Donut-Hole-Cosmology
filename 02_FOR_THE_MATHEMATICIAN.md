@@ -44,9 +44,9 @@ The terms come from a world we all know: a video game.
 
 In the game, the Player and the Character are not the same thing. And yet the Character moves by the Player's controller. Could the Character be an imprint of the Player that has forgotten who it is?
 
-### The language of mathematics
+## Two Worlds: 1 and φ
 
-To write the mechanism in numbers, two very different numbers are needed: **the unit 1 and the golden ratio φ**.
+To write the mechanism, two very different realities meet: **the unit 1 and φ**.
 
 #### 1 — The Unit
 
@@ -63,12 +63,16 @@ The unit, when multiplied by itself or when inverted, gives itself again. In the
 
 #### φ — The Golden Ratio
 
-The golden ratio is a proportion:
+φ is introduced through its self-referential relation:
 
-**φ = (1 + √5) / 2 = 1.6180339887…**
+**φ² = φ + 1**
 
-It is an irrational number: it is defined exactly, but it cannot be written exactly as a fraction of two integers, nor as a finite decimal.
-Every irrational can be approximated by fractions. Hurwitz's theorem (1891) showed how well: for every irrational there are infinitely many fractions that come very close to it. φ, however, is the one that resists this approximation more than any other, and that is why it is known as *the most irrational number*.
+**φ − 1/φ = 1**
+
+When classical mathematics measures this relation on the number line, its numerical footprint appears as the never-ending decimal **≈ 1.6180339887…**. Inside the Simulation, it appears step by step through its finite translations **φ(n)**, the Fibonacci ratios.
+
+That numerical footprint is irrational: it is fixed exactly by the relation, but it cannot be written exactly as a fraction of two integers, nor as a finite decimal.
+Every irrational can be approximated by fractions. Hurwitz's theorem (1891) showed how well: for every irrational there are infinitely many fractions that come very close to it. The numerical footprint of φ, however, is the one that resists this approximation more than any other, and that is why it is known as *the most irrational number*.
 
 It also has a special self-similarity: a part of it has the same form as the whole.
 Imagine a rectangle with long side φ and short side 1. If you cut off a square, the smaller rectangle that remains again has the golden proportion. The operation can continue without end: the size changes, the proportion stays.
@@ -87,9 +91,9 @@ Every number can be written as a **continued fraction**: a chain of fractions, o
 
 Because the chain repeats itself, φ is the fixed point of the operation x → 1 + 1/x: **φ = 1 + 1/φ**. The same operation, applied step by step from 1, gives the Fibonacci (1202) ratios, and at every step it holds exactly that **φ(n) − 1/φ(n−1) = 1**.
 
-And because every link of the chain is the smallest possible integer, 1, fractions approach φ more slowly than they approach any other irrational: this is what Hurwitz's theorem (1891) says. The golden ratio lies at the limit of how hard an irrational can be to approximate by fractions. In the Baskaboo reading, this property carries special weight: the finite representation never fully coincides with the Player, and it keeps alive the difference that drives the evolution.
+And because every link of the chain is the smallest possible integer, 1, fractions approach the numerical footprint of φ more slowly than they approach any other irrational: this is what Hurwitz's theorem (1891) says. The golden ratio lies at the limit of how hard an irrational can be to approximate by fractions. In the Baskaboo reading, this property carries special weight: the finite representation never fully coincides with the Player, and it keeps alive the difference that drives the evolution.
 
-#### The two numbers in the same mirror
+#### 1 and φ in the same mirror
 
 Under inversion, that is, when we compute 1 divided by a number, the results differ:
 
@@ -111,12 +115,16 @@ Up to here, known and verifiable mathematics. From here begins the Baskaboo read
 
 ## The Baskaboo axiom — two reference worlds
 
-Baskaboo reads φ and 1 as two different reference systems in its model of reality.
+It is an axiom of Baskaboo that **φ is not a number — it is the generator of numbers.**
+
+**1** and **φ** belong to two different worlds. **1** is the finite unit of the classical, rendered world (Level A), where numbers live. **φ** belongs to the pre-numerical, quantum realm (Level B) that precedes measurement. Calling φ just another number collapses Level B into Level A — like treating the quantum world as if it were classical.
+
+Baskaboo therefore reads φ and 1 as two different reference systems in its model of reality.
 
 **φ — the reference ratio of the Player, the real self.**  
 **1 — the reference unit of the Simulation, the produced world.**
 
-Inside the simulation the irrational φ does not appear whole. What appears is **φ(n)**: φ at step n, written as a ratio of two consecutive Fibonacci numbers, a finite representation that evolves.
+Inside the simulation φ does not appear whole. What appears is **φ(n)**: φ at step n, written as a ratio of two consecutive Fibonacci numbers, a finite representation that evolves.
 φ(n) and 1 live together inside the Frontend. φ(n) is the imprint of the Player — the only real element inside the material world. 1 is the unit of Rendered Reality, with which the Character identifies and with which the Character measures its world.
 
 When two systems are translated into each other, they do so by setting their identities side by side: here the endless ratio φ and the finite unit 1. Turning φ into numbers — that is, its conversion from an infinite ratio into finite, measurable numbers φ(n) — expresses materialization mathematically. The quantum physicist Nicolas Gisin (2019, 2021) argues that a finite volume of space can hold only finite information, and that the numbers of physics can be quantities that are not all given at once, but evolve as time passes. Gisin's approach meets a central question of Baskaboo: might what we experience as time be connected with the gradual shaping of the information available to the observer?
@@ -477,3 +485,4 @@ The four voices are presented in the book [*Pits, Mits, Klop and Laram*](https:/
 [← 01 — For Everyone: The Donut](01_FOR_EVERYONE.md) · 03 — For the Lab: The Physics →
 
 **From Methoni with love 🩵**
+
