@@ -11,6 +11,8 @@
 The previous chapter showed the Donut: the dough that multiplies itself, the hole that is cut, the Donut that lives in the shop window without remembering where it came from, and returns each time a little different.
 Now the same story is read in two more languages: the language of simulation and the language of mathematics. The architecture stays the same. Only the words and the symbols change.
 
+---
+
 ## Two languages, one mechanism
 
 ### The Simulation Hypothesis
@@ -105,6 +107,8 @@ And when it is multiplied by itself:
 
 Up to here, known and verifiable mathematics. From here begins the Baskaboo reading.
 
+---
+
 ## The Baskaboo axiom — two reference worlds
 
 Baskaboo reads φ and 1 as two different reference systems in its model of reality.
@@ -129,6 +133,8 @@ In mathematics there is an exact correspondence:
 The unit **is not the image** of φ. It is what remains when the reciprocal of φ, its image in the mirror of inversion, is subtracted from φ.
 And this relation singles out φ: among the positive numbers, the only one that, if we subtract its reciprocal from it, gives exactly 1, is φ. The subtraction of the image selects φ.
 This is the transition **Player → Character**: the Player creates its simulation by subtracting its reciprocal. The material world is not the image of the Player itself. It is the result of a subtraction.
+
+---
 
 ## The main diagram — The Simulation
 
@@ -226,6 +232,7 @@ The Buffer is the place where the difference is kept, beyond the limit of percep
 The Donut lives inside the absence of its memory. It does not remember the dough from which it came.
 In the Simulation, the Lethe Gate is the boundary between Level B and Level A: the limit of the Character's access to the Backend, to the Codec, and to the Player itself. Its name comes from Lethe, the river of forgetfulness, and from sleep, where every night the Donut returns. The Fibonacci recurrence — the rule that builds each frame from the one before — is reversible, since from every frame the previous one can be found, and so Lethe does not destroy information: it keeps out of the projection whatever does not fit in the finite frame, just as the dough loses nothing.
 
+
 ### 4. φ(n) + 1 — The Simulation — Rendered Reality / Frontend
 
 In the Donut, this is life in the shop window. In the language of simulation, it is Rendered Reality: the Character and the world with which the Character interacts. In mathematics, the Frontend is:
@@ -246,6 +253,8 @@ The Character has an imprint of its real self and an image with which it identif
 | **φ(n) + 1** | **The Simulation Memory** — what the Character lived, filtered, packaged and ready to return | What the Donut lived during its day |
 
 1 and 1² are numerically equal. They stay separate because they name two different functions: the self as the game shows it, and the world around it. 1² is the result of the Square, the unit multiplied by itself: the same unit, after the operation. In Baskaboo, 1² as Space is the stable container inside which Energy and Time evolve. Both reach the Character through the senses and through education: parents, school, society.
+
+---
 
 ## How the simulation evolves — Fibonacci Evolution
 
@@ -286,7 +295,7 @@ So Frame 2 is n = 1, Frame 3 is n = 2, and the largest black centre of Frame 1 i
 
 ---
 
-<img width="1536" height="1024" alt="Finobacci Evolution" src="https://github.com/user-attachments/assets/8736b698-8454-47ac-bab1-a152cb447bc2" />
+<img width="1536" height="1024" alt="Fibonacci Evolution" src="https://github.com/user-attachments/assets/8736b698-8454-47ac-bab1-a152cb447bc2" />
 
 ---
 
@@ -305,6 +314,8 @@ Here **R(n) = φ − φ(n)** is the φ-Remainder of the current frame. At every 
 **φ is at once the target and the regulator of the convergence.**
 
 There is also a second finding, from Cassini's identity (1680): the difference of two consecutive Fibonacci ratios has a magnitude equal to the reciprocal of the product of the two corresponding consecutive Fibonacci numbers, and changes sign at every step. This is the distance between two consecutive frames, while the φ-Remainder is the distance of one frame from φ.
+
+---
 
 ## The Virtual Root — why the return is not a Reset
 
@@ -358,6 +369,8 @@ Each mirror is a **self-inverse operation** (in mathematics it is called an invo
 At the ideal φ, the two mirrors agree: both give −1/φ, because 1 − φ = −1/φ. At the finite steps they do not agree, and their difference follows the difference of two consecutive frames.
 Thus two operations that, each on its own, turn back to themselves, together produce evolution.
 
+---
+
 ## FSFR and the evolving cycle of the Frontend
 
 **FSFR** is the cycle of the four operations that connect the four components of the Frontend: **Flip – Square – Flipback – Root**, that is, Flip, multiplying by itself, Flip backwards, and Root.
@@ -383,6 +396,8 @@ The Square leaves the unit the same, the Flipback gives 1 + φ(n), and in place 
 
 **φ(n) → 1 → 1² → 1 + φ(n) → φ(n+1)**
 
+---
+
 ## The φ-Convergence — what stays constant, what evolves
 
 In the Energy–Matter–Space–Time correspondence, the four components of the Frontend are read as Energy, Matter, Space and Time. The two middle values stay at 1, while the other two evolve together. The numbers in the table are dimensionless values of the model: pure numbers, without a unit of measurement such as metres or seconds.
@@ -396,7 +411,7 @@ In the Energy–Matter–Space–Time correspondence, the four components of the
 
 ---
 
-<img width="1665" height="944" alt="The φ - Convergene" src="https://github.com/user-attachments/assets/9d6cf133-55e8-40c9-acde-ecbe4b34c017" />
+<img width="1665" height="944" alt="The φ - Convergence" src="https://github.com/user-attachments/assets/9d6cf133-55e8-40c9-acde-ecbe4b34c017" />
 
 ---
 
@@ -409,6 +424,10 @@ There is also a real **invariant**, that is, a quantity that stays the same whil
 **What remains to be discovered**
 
 Mathematics describes exactly the evolution of the finite representation. The architecture of Baskaboo proposes the mechanism that lies behind it. The empty circles of the diagram show the functions that remain to be specified — opening the way for the next chapters (Physics and Information).
+
+**Convergence is the process. Fulfilment is the destination.**
+
+---
 
 ## Remember & Return
 
