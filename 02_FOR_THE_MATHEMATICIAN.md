@@ -5,8 +5,7 @@
 
 ---
 
-<img width="926" height="1698" alt="Diagram φ Baskaboo" src="https://github.com/user-attachments/assets/263a4f06-cc38-446a-b14c-ac0770e0c46b" />
-
+<img width="926" height="1699" alt="The Simulation" src="https://github.com/user-attachments/assets/ecbb2701-ed9d-4be8-8bd5-b13298844291" />
 
 ---
 
@@ -379,7 +378,11 @@ In the Energy–Matter–Space–Time correspondence, the four components of the
 | Evolution (n ≥ 1) | φ(n) | 1 | 1² | φ(n) + 1 |
 | Fulfilment (n → ∞) | φ | 1 | 1² | φ² |
 
-![The phi convergence — four dimensionless components, from Point 0 to Fulfilment](assets/02-phi-convergence.png)
+---
+
+<img width="1665" height="944" alt="The φ - Convergene" src="https://github.com/user-attachments/assets/9d6cf133-55e8-40c9-acde-ecbe4b34c017" />
+
+---
 
 At Point 0 everything is 1: the unit before any difference. At the Big Bang, n = 0, the first operation takes place: numerically only Time changes, from 1 to 2, because Time is φ(n) + 1, the sum with the unit, and 1 + 1 = 2. Energy, Matter and Space stay at the unit, and Space is now written 1². In Evolution, n ≥ 1, Energy is φ(n) and Time is φ(n) + 1. At Fulfilment, Energy reaches φ and Time reaches φ².
 
