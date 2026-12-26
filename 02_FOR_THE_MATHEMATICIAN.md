@@ -6,14 +6,14 @@
 
 ---
 
+<img width="512" height="768" alt="Reading Key — φ is not a number In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A." src="https://github.com/user-attachments/assets/67419486-36fe-41a0-9240-4ae4399e09ed" />
+
+---
+
 **The story:** Player → Simulator → Codec → Simulation → Simulation Memory → Return → Next Fibonacci Step
 
 The previous chapter showed the Donut: the dough that multiplies itself, the hole that is cut, the Donut that lives in the shop window without remembering where it came from, and returns each time a little different.
 Now the same story is read in two more languages: the language of simulation and the language of mathematics. The architecture stays the same. Only the words and the symbols change.
-
----
-
-<img width="1024" height="1536" alt="Phi is not a Number" src="https://github.com/user-attachments/assets/67419486-36fe-41a0-9240-4ae4399e09ed" />
 
 ---
 
