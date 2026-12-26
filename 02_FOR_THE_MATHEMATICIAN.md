@@ -13,6 +13,10 @@ Now the same story is read in two more languages: the language of simulation and
 
 ---
 
+<img width="1024" height="1536" alt="Phi is not a Number" src="https://github.com/user-attachments/assets/67419486-36fe-41a0-9240-4ae4399e09ed" />
+
+---
+
 ## Two languages, one mechanism
 
 ### The Simulation Hypothesis
