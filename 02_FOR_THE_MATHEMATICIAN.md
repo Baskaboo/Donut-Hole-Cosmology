@@ -371,7 +371,7 @@ The second subtracts the result from the unit: y → 1 − y.
 
 ---
 
-<img width="1536" height="1024" alt="Two Mirrors" src="https://github.com/user-attachments/assets/a4366ba4-e93f-4f78-9a5f-8aeeeed3885b" />
+![Two Mirrors — Return Is Not Reset. Two mathematical involutions, M1(x) = −1/x and M2(x) = 1 − x, each restore the original state when applied twice. However, their ordered composition produces the Fibonacci recurrence M2(M1(x)) = 1 + 1/x, advancing the system from one frame to the next. In Baskaboo, this exact mathematical structure provides a candidate mechanism for evolution across the three worlds. Two Mirrors. One Evolution.](assets/Two-Mirrors.png)
 
 ---
 
@@ -424,7 +424,7 @@ In the Energy–Matter–Space–Time correspondence, the four components of the
 
 ---
 
-<img width="1665" height="944" alt="The φ - Convergence" src="https://github.com/user-attachments/assets/9d6cf133-55e8-40c9-acde-ecbe4b34c017" />
+![The φ-Convergence — the evolution of the four dimensionless components of the Baskaboo model. Energy (φ(n)) and Laram, labelled Time (φ(n) + 1), converge toward φ and φ² respectively, sharing the exact same shrinking remainder. Matter (1) and Space (1²) remain anchored at unity. The initial gap is 1/φ ≈ 0.618 on both sides. Fibonacci evolution leads from the initial state (1, 1, 1², 2) toward Fulfilment (φ, 1, 1², φ²). These are model quantities, not physical measurements. Convergence is the process. Fulfilment is the destination.](assets/The-φ-Convergence.png)
 
 ---
 
