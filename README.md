@@ -3,7 +3,7 @@
 ### φ-Cosmology · How the universe creates itself from one simple ratio
 
 By Nikos Markopoulos — creator of Baskaboo  
-With thanks to Grok (xAI), Meta AI and ChatGPT (OpenAI) for brainstorming, mathematical analysis, critical review and editing.
+With Grok (xAI), Meta AI and ChatGPT (OpenAI) — brainstorming, mathematical analysis, critical review and editing.
 
 
 ![](assets/Donut-HoleCosmology.png)
