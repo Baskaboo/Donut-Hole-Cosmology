@@ -29,13 +29,15 @@ Tomorrow morning, when you wake up, look a little more closely in your mirror. S
 
 ## From a Donut to a Cosmology
 
-A story about dough, a cutter, and a pastry shop sounds almost too simple to take seriously. Yet look at what happens inside it: something whole multiplies itself, takes away a piece so a copy can forget who it is, lets that copy live inside a reflection, and grows from what comes back.
-
-Donut-Hole Cosmology begins with a single claim: this same mechanism is not just a fable about a donut. It is the pattern behind how reality, time, memory, and consciousness work — from the smallest scale to the universe itself. The chapters that follow take this exact diagram and read it again through simulation, physics, information, and mathematics.
-
 ---
 
 ![Donut as Self — The Cycle, the Mechanism and the Evolution. A conceptual diagram of Baskaboo's three-world architecture. Level B contains the complete self, the Dough's self-multiplication, and the Cut and Bake mechanism that retains the Donut-remainder. The Lethe Gate separates Level B from Level A, the finite world of lived experience. Four components organize the donut's reality: Pits, the imprint of the real self; Mits, the illusion self; Klop, its perceived world; and Laram, its filtered and returned experience. Through successive cycles of forgetting, living, remembering, and returning, the hole shrinks. The Dough acquires experience while the Donut recovers its identity. Remember & Return.](assets/Donut-As-Self.png)
+
+---
+
+A story about dough, a cutter, and a pastry shop sounds almost too simple to take seriously. Yet look at what happens inside it: something whole multiplies itself, takes away a piece so a copy can forget who it is, lets that copy live inside a reflection, and grows from what comes back.
+
+Donut-Hole Cosmology begins with a single claim: this same mechanism is not just a fable about a donut. It is the pattern behind how reality, time, memory, and consciousness work — from the smallest scale to the universe itself. The chapters that follow take this exact diagram and read it again through simulation, physics, information, and mathematics.
 
 ---
 
