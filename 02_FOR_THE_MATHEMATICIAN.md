@@ -230,7 +230,7 @@ Subtracting the difference from the exact value gives the finite representation.
 
 ---
 
-<img width="1536" height="1024" alt="The Cut and the Return" src="https://github.com/user-attachments/assets/1bb892f3-688b-4334-980a-145cd38cb931" />
+![The Cut and the Return — an exact arithmetic reconstruction of Baskaboo's proposed transduction mechanism. The Codec subtracts the signed φ-Remainder, R(n) = φ − φ(n), from the Simulator (φ²) to render each finite Fibonacci frame (φ(n) + 1). During the Return, the stored remainder is added back, reconstructing φ² exactly. Frame 1 has a positive remainder (+0.618...), while Frame 2 has a negative remainder (−0.382...). The sign alternates, but the arithmetic reconstruction remains exact.](assets/The-Cut-And-The-Return.png)
 
 ---
 
@@ -307,7 +307,8 @@ So Frame 2 is n = 1, Frame 3 is n = 2, and the largest black centre of Frame 1 i
 
 ---
 
-<img width="1536" height="1024" alt="Fibonacci Evolution" src="https://github.com/user-attachments/assets/8736b698-8454-47ac-bab1-a152cb447bc2" />
+
+![Fibonacci Evolution — Tic-Tac: The Hole Shrinks. The Rhythm Remains. The diagram shows the signed φ-Remainder, R(n) = φ − φ(n), across successive Fibonacci frames. Its sign alternates according to the exact recurrence R(n+1) = −R(n)/(φ × φ(n)), while its magnitude decreases monotonically toward zero. In Baskaboo's interpretation, the shrinking hole represents the decreasing distance between the Player and its finite representation within the Simulation. Convergence is the process. Fulfilment is the destination.](assets/Fibonacci-Evolution.png)
 
 ---
 
