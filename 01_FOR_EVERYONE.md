@@ -35,18 +35,15 @@ Donut-Hole Cosmology begins with a single claim: this same mechanism is not just
 
 ---
 
-
-<img width="936" height="1681" alt="Donut as Self — Diagram" src="https://github.com/user-attachments/assets/343553e3-b455-4b9d-8cc2-1e09e56e307f" />
-
+![Donut as Self — The Cycle, the Mechanism and the Evolution. A conceptual diagram of Baskaboo's three-world architecture. Level B contains the complete self, the Dough's self-multiplication, and the Cut and Bake mechanism that retains the Donut-remainder. The Lethe Gate separates Level B from Level A, the finite world of lived experience. Four components organize the donut's reality: Pits, the imprint of the real self; Mits, the illusion self; Klop, its perceived world; and Laram, its filtered and returned experience. Through successive cycles of forgetting, living, remembering, and returning, the hole shrinks. The Dough acquires experience while the Donut recovers its identity. Remember & Return.](assets/Donut-As-Self.png)
 
 ---
 
+![The Donut with the Hole — Part 1: The Dough, Creation, The Cut, and The Display. In Baskaboo's metaphor, the Dough represents the complete self, containing potential but lacking lived experience. It multiplies itself and creates a donut. By removing its centre, it creates the hole, representing forgotten memory. The donut enters the pastry shop as a finite representation of its source, unaware of its origin.](assets/Donut-1.png)
 
-<img width="720" height="1425" alt="1" src="https://github.com/user-attachments/assets/191cced7-3b2e-44fe-872d-91e76fba19db" />
+![The Donut with the Hole — Part 2: This Is Me, This Is My World, Experience, and Night. The donut mistakes the reflection of the pastry shop for its identity and the world beyond the glass for its own reality. Its true reflection remains unrecognized. Through everyday experiences, it gathers information about itself without realizing it. Sleep marks the transition between lived experience and return.](assets/Donut-2.png)
 
-<img width="720" height="1326" alt="2" src="https://github.com/user-attachments/assets/ac265074-c018-4681-b7a0-83a2e42e5e14" />
-
-<img width="720" height="1758" alt="3" src="https://github.com/user-attachments/assets/6b051938-ea8c-4c0d-b7ba-c5f2f9e5bc2b" />
+![The Donut with the Hole — Part 3: The Replacement, A New Day, Time, Knowledge, and In the Mirror. The Dough retains the donut's lived experience and creates a new donut with a smaller hole. The donut experiences continuity, gradually recovering its identity, while the Dough gains experiential knowledge. The shrinking hole symbolizes convergence toward Fulfilment. The Dough learns who it is. The Donut remembers who it is.](assets/Donut-3.png)
 
 ---
 
