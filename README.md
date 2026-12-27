@@ -152,7 +152,7 @@ The central repository is one doorway into a larger network of related projects.
 
 ![Pits, Mits, Klop and Laram — A Story About the Universe, by Nikos Markopoulos, creator of Baskaboo. The book rests on the ancient stone causeway leading to the Bourtzi fortress of Methoni, Greece, surrounded by sea mist and golden sunlight. Its cover depicts the four one-eyed characters representing the Four Voices of Baskaboo: desire, understanding, relation, and memory. A philosophical exploration of reality, consciousness, identity, and the generative architecture of the universe.](assets/Pits-Mits-Klop-Laram.png)
 
-The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the basis for the creation of [Baskaboo GitHub organization](https://github.com/Baskaboo).
+The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the basis for the creation of [Home of Baskaboo](https://github.com/Baskaboo).
 
 ---
 
