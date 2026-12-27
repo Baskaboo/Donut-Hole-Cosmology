@@ -85,6 +85,8 @@ Imagine a rectangle with long side φ and short side 1. If you cut off a square,
 
 <img width="1536" height="1024" alt="Two Numbers" src="https://github.com/user-attachments/assets/72b7fb69-1aee-4f57-abc9-b49680056a5a" />
 
+!["Two Principles. Two Worlds. In Baskaboo, 1 represents stable identity, while φ represents self-transforming relation. One preserves itself. The other generates. What if reality emerges from the relationship between them?"](assets/Two-Principles.png)
+
 ---
 
 #### Why φ and not another irrational
