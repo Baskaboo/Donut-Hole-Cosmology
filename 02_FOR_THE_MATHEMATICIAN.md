@@ -6,9 +6,7 @@
 
 ---
 
-
-<img width="683" height="1024" alt="Reading Key — φ is not a number In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A." src="https://github.com/user-attachments/assets/08312abd-ffc7-4f3b-a235-16002ef2fa78" />
-
+!["Reading Key — φ is not a number In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It is the generator of numbers. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A."](assets/Phi-is-not-a-Number.png)
 
 ---
 
