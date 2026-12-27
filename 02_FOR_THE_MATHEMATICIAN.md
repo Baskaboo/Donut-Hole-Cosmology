@@ -152,11 +152,7 @@ This is the transition **Player → Character**: the Player creates its simulati
 
 ---
 
-<img width="926" height="1699" alt="The Simulation" src="https://github.com/user-attachments/assets/013a98c1-8fa0-43e4-a26c-ac6e75f8f322" />
-
 !["The Simulation — Baskaboo's proposed architecture of reality based on φ² = φ + 1. The Player (φ) represents the pre-numerical generative principle. The Simulator (φ²), the Codec (=), and the Simulation (φ(n) + 1) form a three-layer transduction loop. The Codec retains and restores the φ-Remainder as the Simulation evolves through Fibonacci ratios. The four frontend components represent the Player's Imprint, the Rendered Self, the Environment, and Simulation Memory. The remainder alternates in sign and converges to zero. Remember & Return."](assets/The-Simulation.png)
-
-!["The Simulation — Baskaboo's proposed architecture of reality based on φ² = φ + 1. The Player (φ) represents the pre-numerical generative principle. The Simulator (φ²), the Codec (=), and the Simulation (φ(n) + 1) form a three-layer transduction loop. The Codec retains and restores the φ-Remainder as the Simulation evolves through Fibonacci ratios. The four frontend components represent the Player's Imprint, the Rendered Self, the Environment, and Simulation Memory. The remainder alternates in sign and converges to zero. Remember & Return."](The-Simulation.png)
 
 ---
 
