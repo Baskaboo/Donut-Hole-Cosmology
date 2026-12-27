@@ -5,7 +5,8 @@
 By Nikos Markopoulos — creator of Baskaboo  
 With thanks to Grok (xAI), Meta AI and ChatGPT (OpenAI) for brainstorming, mathematical analysis, critical review and editing.
 
-<img width="1280" height="640" alt="Donut-Hole Cosmology" src="https://github.com/user-attachments/assets/e4f521f9-7012-4526-b633-89dcc566e24c" />
+
+![](assets/Donut-HoleCosmology.png)
 
 ---
 
