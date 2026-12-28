@@ -19,6 +19,10 @@
 
 ---
 
+![The Rule Is Timeless — The story is not. A philosophical statement expressing Baskaboo's distinction between the timeless generative rule and the unfolding of lived experience.](assets/The-Rule-Is-Timeless.png)
+
+---
+
 ***The rule is timeless. The story is not.***
 
 ## 1. The book and the rule
@@ -81,9 +85,21 @@ A user opens their phone. Dozens of pieces of information appear. The user did n
 
 > ***We do not choose every possibility we are given. But through our choices, we take part in creating the possibilities we will be given.***
 
+---
+
+![The Next Frame — How Experience Shapes Possibility. In the proposed Baskaboo architecture, the Source (φ²) provides possibilities, the Player (φ) chooses, and the Character experiences reality through its two selves, φ(n) and 1. Simulation Memory (φ(n)+1, converging to φ+1) filters and returns new knowledge to the Source, shaping the next package of possibilities.](assets/The-Next-Frame.png)
+
+---
+
 ## 6. Fixed structure — Open experience
 
 Two donuts. Same size. Same hole. Same place in the shop window. One lived one story. The other, a completely different one. Their structure is the same. Their content is not. So far, the mathematics of Baskaboo describes how the frame is created. It does not describe what happens inside it.
+
+---
+
+![The Book That Writes Itself — Fixed Structure, Open Experience. Three successive frames, φ(n), φ(n+1) and φ(n+2), illustrate the distinction between structural evolution governed by a fixed mathematical rule and lived evolution shaped by the Player's choices and experiences.](assets/The-Book-That-Writes-Itself.png)
+
+---
 
 | | **Structural Information** | **Experiential Information** |
 | --- | --- | --- |
