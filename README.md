@@ -102,6 +102,9 @@ And after the five views, one final question: Where does the mechanism lead?
 ### [02 — For the Mathematician: The Simulation](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/02_FOR_THE_MATHEMATICIAN.md)
 *φ² = φ + 1 is not just an equation. What if it never closes — and the leftover is the engine of time? No stories. Only equations. If this is the mechanism, everything else is its shadow.*
 
+### [02B — The Book That Writes Itself](02B_THE_BOOK_THAT_WRITES_ITSELF.md)
+What if the rule of reality is written, but its story is not? The rule creates the frames. The Player shapes the experience. The Source remembers. What you live today helps shape the possibilities of tomorrow.
+
 ### [03 — For the Lab: The Physics](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/03_FOR_THE_LAB.md)
 *What if the same gap that makes you forget also holds atoms together and expands the universe? Here is what to measure — and what would kill the theory. If the lab confirms it, this is the real machine.*
 
