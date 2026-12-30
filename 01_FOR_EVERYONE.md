@@ -50,11 +50,7 @@ With every frame, the distance becomes smaller. The donut comes closer to rememb
 
 ---
 
-![The Donut and the Hole — The outer boundary remains fixed at φ while its numerical imprint φ(n) oscillates around φ. The hole represents the magnitude of the signed remainder, |φ − φ(n)|, which gradually approaches zero. Black indicates deficit; hatching indicates excess.](assets/The-Donut-and-the-Hole-Fixed-Boundary.gif)
-
----
-
-## A story about dough, a cutter, and a pastry shop.
+# A story about dough, a cutter, and a pastry shop.
 
 A story about dough, a cutter, and a pastry shop sounds almost too simple to take seriously. Yet look at what happens inside it: something whole multiplies itself, takes away a piece so a copy can forget who it is, lets that copy live inside a reflection, and grows from what comes back.
 
