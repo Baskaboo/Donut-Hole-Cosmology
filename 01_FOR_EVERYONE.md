@@ -35,6 +35,27 @@ Tomorrow morning, when you wake up, look a little more closely in your mirror. S
 
 ---
 
+### The Boundary Remains. The Hole Shrinks.
+
+The donut does not change its outer boundary. What changes is the distance from its true Self.
+Sometimes it experiences itself as less than it is. Sometimes as more than it is.
+This is the Tic-Tac.
+With every frame, the distance becomes smaller. The donut comes closer to remembering who it really is.
+
+**The hole shrinks. The rhythm remains.**
+
+---
+
+![The Donut and the Hole — A fixed outer boundary represents φ. The hole visualizes the magnitude of the φ-Remainder, |φ − φ(n)|. The remainder alternates between deficit (Tic) and excess (Tac), while its magnitude gradually approaches zero.](assets/The-Donut-and-the-Hole-Fixed-Boundary.gif)
+
+---
+
+![The Donut and the Hole — The outer boundary remains fixed at φ while its numerical imprint φ(n) oscillates around φ. The hole represents the magnitude of the signed remainder, |φ − φ(n)|, which gradually approaches zero. Black indicates deficit; hatching indicates excess.](assets/The-Donut-and-the-Hole-Fixed-Boundary.gif)
+
+---
+
+## A story about dough, a cutter, and a pastry shop.
+
 A story about dough, a cutter, and a pastry shop sounds almost too simple to take seriously. Yet look at what happens inside it: something whole multiplies itself, takes away a piece so a copy can forget who it is, lets that copy live inside a reflection, and grows from what comes back.
 
 Donut-Hole Cosmology begins with a single claim: this same mechanism is not just a fable about a donut. It is the pattern behind how reality, time, memory, and consciousness work — from the smallest scale to the universe itself. The chapters that follow take this exact diagram and read it again through simulation, physics, information, and mathematics.
