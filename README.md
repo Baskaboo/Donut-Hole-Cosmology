@@ -117,6 +117,9 @@ What if the rule of reality is written, but its story is not? The rule creates t
 ### [06 — The Convergence: Remember & Return](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/06_THE_CONVERGENCE.md)
 *You have seen the mechanism. Now ask where it leads. Could evolution be the restoration of unity?*
 
+### [07 — φ and the Gang of Closed Infinities: Time and the Expanding Universe](https://github.com/Baskaboo/Donut-Hole-Cosmology/blob/main/07_PHI_AND_THE_GANG_OF_CLOSED_INFINITIES.md)
+*What if irrational numbers are not here to describe the universe, but to run it? One digit at a time, φ writes time, space and the classical world.*
+
 ---
 
 **One view gives you a perspective.**  
