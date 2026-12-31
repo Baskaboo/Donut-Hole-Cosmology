@@ -125,7 +125,7 @@ It starts from 1. In each next position, it looks among the digits 0–9 for the
 
 n counts the positions that have been revealed. The rule remains the same.
 
-*The Creator knows no numbers. Numbers are the language of the Simulation.*
+*The Source knows no numbers. Numbers are the language of the Simulation.*
 
 ---
 
