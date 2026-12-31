@@ -10,9 +10,11 @@
 
 *07 — Mathematics · Physics · Simulation · Metaphysics*
 
-*What if irrational numbers*  
-*are not here to describe the universe,*  
-*but to run it?*
+---
+
+![What if irrational numbers are not here to describe the universe, but to run it? Baskaboo](assets/What-If-Irrational-Numbers-Run-It)
+
+---
 
 > **Reading Key — φ is not a number:** In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A.
 
