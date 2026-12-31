@@ -90,7 +90,7 @@ These four make the closed spaceship. Several members give the unit from their p
 
 ---
 
-## 3. The Creator Knows No Numbers
+## 3. The Source Knows No Numbers
 
 ---
 
