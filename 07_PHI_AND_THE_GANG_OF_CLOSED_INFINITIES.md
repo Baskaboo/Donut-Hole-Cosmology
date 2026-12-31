@@ -298,6 +298,8 @@ Coldea et al. (2010) measured, in cobalt niobate, a magnetic material, the ratio
 
 Zurek (2003, 2009) showed how the contact of a quantum system with its environment suppresses quantum interference, that is, the interplay between its different possibilities. This is decoherence.
 
+Decoherence has two faces. Locally, a system looks classical because it has become entangled, deeply bound in a quantum way, with everything around it. Globally, the universe becomes more entangled, more one. The Character sees the world grow solid. From outside, the whole is joining together.
+
 Aharonov, Albert and Vaidman (1988) described weak measurement: we touch a quantum system so lightly that each time we get a limited piece of information. This is controlled pumping.
 
 Holevo (1973) proved that, without additional resources such as pre-existing quantum entanglement (a deep quantum bond between sender and receiver), from one qubit, the smallest unit of quantum information, we can obtain at most one classical bit, that is, one yes-or-no answer. The Whole passes to us only in classical pieces.
