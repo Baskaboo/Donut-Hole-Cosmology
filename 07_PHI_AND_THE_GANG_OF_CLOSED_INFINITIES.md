@@ -5,7 +5,7 @@ With Grok (xAI), ChatGPT (OpenAI), Meta AI, Claude, Perplexity and DeepSeek — 
 
 ### The Generation of Time and the Expansion of the Universe
 
-*07 — Mathematics · Physics · Simulation · Metaphysics*
+*Mathematics · Physics · Simulation · Metaphysics*
 
 ---
 
@@ -18,6 +18,8 @@ With Grok (xAI), ChatGPT (OpenAI), Meta AI, Claude, Perplexity and DeepSeek — 
 ---
 
 > **Reading Key — φ is not a number:** In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A.
+
+---
 
 **Mathematics**
 
