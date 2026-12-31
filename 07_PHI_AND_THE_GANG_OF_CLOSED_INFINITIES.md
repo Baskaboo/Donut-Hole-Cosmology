@@ -122,7 +122,7 @@ They did not come to change our numbers. They came to use them.
 
 **The Closed Infinities are the agents of the simulation. Our numbers are their tools. Arithmetic operations are their interface.**
 
-Let us look at a simple relation in Level A, where φ has a numerical value:
+Let us look at a simple relation in Level A, where φ leaves its numerical footprint:
 
 **φ(n) + 1**
 
@@ -227,7 +227,7 @@ In our decimal system, in Level A, the first still frame falls at the fourth dec
 
 The frame advances. The numerical value remains the same. The revelation continues.
 
-In the base φ of Bergman (1957), φ's own language in Level A, φ is written simply as 10: two digits, no infinity. Infinity appears only when we translate it into our language. Which numerical language does the Codec really use?
+In the base φ of Bergman (1957), φ's own language, φ is written simply as 10: two digits, no infinity. Infinity appears only when we translate it into our language. Which numerical language does the Codec really use?
 
 Within each frame, Energy inflates Matter and spreads it into Space. The process leaves information behind. Its events acquire a history.
 
@@ -276,7 +276,7 @@ This is Baskaboo's ontological reading, that is, what reality is for Baskaboo:
 
 ### Information and Time — Nicolas Gisin
 
-Gisin (2021), following the study by Flavio Del Santo and Nicolas Gisin (2019) on physics with finite information, draws on intuitionistic mathematics: a tradition going back to Brouwer (1907), in which numbers are built step by step in time and are not ready-made, completed infinite objects. In Level A, the Codec does exactly this with φ: it releases it digit by digit, by a fixed rule. For Gisin (2021), this differs from the creation of new, unpredictable information. Our question is whether executing a rule can produce time.
+Gisin (2021), following the study by Flavio Del Santo and Nicolas Gisin (2019) on physics with finite information, draws on intuitionistic mathematics: a tradition going back to Brouwer (1907), in which numbers are built step by step in time and are not ready-made, completed infinite objects. In Level A, the Codec does exactly this with the footprint of φ: it releases it digit by digit, by a fixed rule. For Gisin (2021), this differs from the creation of new, unpredictable information. Our question is whether executing a rule can produce time.
 
 [Del Santo & Gisin, 2019](https://doi.org/10.1103/PhysRevA.100.062107) · [Gisin, 2021](https://doi.org/10.1007/s11229-021-03378-z)
 
@@ -284,7 +284,7 @@ Gisin (2021), following the study by Flavio Del Santo and Nicolas Gisin (2019) o
 
 Dan Shechtman (1984) discovered quasicrystals, structures of matter with order but without periodic repetition. In the Nobel Lecture in Chemistry (Shechtman, 2011), φ is shown in the proportions of their diffraction pattern, that is, the image created when rays scatter off them.
 
-Coldea et al. (2010) measured, in cobalt niobate, a magnetic material, the ratio between its two lowest excitation energies. In Level A it was close to φ, as Zamolodchikov (1989) had predicted.
+Coldea et al. (2010) measured, in cobalt niobate, a magnetic material, the ratio between its two lowest excitation energies. In Level A it was close to 1.618…, the numerical footprint of φ, as Zamolodchikov (1989) had predicted.
 
 [Shechtman — Nobel Lecture, 2011](https://www.nobelprize.org/uploads/2018/06/shechtman-lecture_slides.pdf) · [Coldea et al., 2010](https://doi.org/10.1126/science.1180085)
 
@@ -308,7 +308,7 @@ Margolus and Levitin (1998) proved that the available energy of a quantum system
 
 A quantum computer keeps its quantum state protected, like the skin of the ball, processes it with controlled pulses, like the presses of the pump, and at the end reads out a classical result.
 
-Anyons are particles that exist only in two dimensions. Fibonacci anyons, denoted by τ, are defined by a fusion rule, that is, by what results when they are joined: two τ together give either the vacuum, written as 1, or τ again (**τ ⊗ τ = 1 ⊕ τ**). From this rule follows their quantum dimension d, the number that tells how much their possibilities grow with each new anyon: in Level A, d is the positive solution of d² = d + 1, that is, φ (Trebst et al., 2008). **Physics writes the relation first and the number follows: it is Baskaboo's axiom inside published physics.**
+Anyons are particles that exist only in two dimensions. Fibonacci anyons, denoted by τ, are defined by a fusion rule, that is, by what results when they are joined: two τ together give either the vacuum, written as 1, or τ again (**τ ⊗ τ = 1 ⊕ τ**). From this rule follows their quantum dimension d, the number that tells how much their possibilities grow with each new anyon: d is the positive solution of d² = d + 1: the relation of φ itself. Its value in Level A, 1.618…, is φ's footprint (Trebst et al., 2008). **Physics writes the relation first and the number follows: it is Baskaboo's axiom inside published physics.**
 
 Freedman, Larsen and Wang (2002) and Kitaev (2003) showed that Fibonacci anyons allow quantum computation protected against errors. Their information is protected by the shape of the state, not by a wall. The ball with a skin containing φ already exists in physics as a design.
 
@@ -364,13 +364,15 @@ One architecture, from three sides: quantum physics, the battery, and the simula
 
 ## 11. Fulfilment
 
-The process has a destination. In Level A, the numerical footprint of φ is written:
+The process has a destination. In Level A, the footprint φ(n) approaches φ without ever becoming it:
 
 **φ(n) → φ**
 
 **φ(n) + 1 → φ²**
 
-Every finite footprint is rational, that is, it can be written as a fraction of two whole numbers. In Level A, φ is irrational. There is no last digit.
+Every finite footprint is rational, that is, it can be written as a fraction of two whole numbers. The footprint never becomes φ: in Level A there is no last digit.
+
+When the translation ends, there is nothing left to separate. Energy, Matter, Space and Time are φ again, in Level B, where φ is not a number.
 
 Fulfilment is The Last Crumb, the limit of manifestation.
 
