@@ -3,15 +3,13 @@
 By Nikos Markopoulos — creator of Baskaboo  
 With Grok (xAI), ChatGPT (OpenAI), Meta AI, Claude, Perplexity and DeepSeek — brainstorming, mathematical analysis, critical review and editing.
 
----
-
-![φ and the Gang of Closed Infinities. They cook our time. They run our simulation. Five members of the gang sit in bubbles with their numerical footprints: ρ 1.324…, 1 + √2 2.414…, Tribonacci 1.839…, √2 1.414…, π 3.141…. In the centre φ holds the clock of time and is the only one connected to the Earth. Its footprint, 1.618…, appears only on the line that reaches the Earth, in Level A.](assets/Phi-And-The-Gang-Of-Closed-Infinities.png)
-
----
-
 ### The Generation of Time and the Expansion of the Universe
 
 *07 — Mathematics · Physics · Simulation · Metaphysics*
+
+---
+
+![φ and the Gang of Closed Infinities. They cook our time. They run our simulation. Five members of the gang sit in bubbles with their numerical footprints: ρ 1.324…, 1 + √2 2.414…, Tribonacci 1.839…, √2 1.414…, π 3.141…. In the centre φ holds the clock of time and is the only one connected to the Earth. Its footprint, 1.618…, appears only on the line that reaches the Earth, in Level A.](assets/Phi-And-The-Gang-Of-Closed-Infinities.png)
 
 ---
 
