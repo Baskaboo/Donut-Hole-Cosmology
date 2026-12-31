@@ -12,7 +12,9 @@
 
 ---
 
-![What if irrational numbers are not here to describe the universe, but to run it? Baskaboo](assets/What-If-Irrational-Numbers-Run-It)
+
+![What if irrational numbers are not here to describe the universe, but to run it? Baskaboo](assets/What-If-Irrational-Numbers-Run-It.png)
+
 
 ---
 
