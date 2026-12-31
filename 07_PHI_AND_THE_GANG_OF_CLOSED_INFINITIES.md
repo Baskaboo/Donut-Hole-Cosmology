@@ -1,5 +1,11 @@
 # φ AND THE GANG OF CLOSED INFINITIES
 
+---
+
+![φ and the Gang of Closed Infinities. They cook our time. They run our simulation. Five members of the gang sit in bubbles with their numerical footprints: ρ 1.324…, 1 + √2 2.414…, Tribonacci 1.839…, √2 1.414…, π 3.141…. In the centre φ holds the clock of time and is the only one connected to the Earth. Its footprint, 1.618…, appears only on the line that reaches the Earth, in Level A.](assets/Phi-And-The-Gang-Of-Closed-Infinities.png)
+
+---
+
 ### The Generation of Time and the Expansion of the Universe
 
 *07 — Mathematics · Physics · Simulation · Metaphysics*
@@ -380,6 +386,10 @@ The asymptotic unfolding fits a universe that continues without a last frame. Wh
 
 ---
 
+![From 11:11 to φφ:φφ. The life of the universe as φ unfolds. 01 Before the Big Bang, 11:11: Energy 1, Matter 1, Space 1, Time 1. 02 Big Bang, the pump is pressed: Energy 1, Matter 1, Space 1², Time 1 + 1 = 2. 03 The Simulation, the ball inflates as 1.6, 1.61, 1.618…: Energy φ(n), Matter 1, Space 1², Time φ(n) + 1. 04 Fulfilment: Energy φ, Matter φ, Space φ, Time φ, φφ:φφ. The boundary disappears when there is no longer anything to separate.](assets/From-11-11-To-Phi-Phi.png)
+
+---
+
 ## 12. From the Code to the Laboratory
 
 We have a picture of the mechanism. We are looking for its physical interface.
@@ -394,6 +404,10 @@ In Level A, the numerical value of φ(n) has a limit. The number of steps has no
 **Decoherence, the expansion of the universe, and the production of time are three expressions of one common mechanism: the gradual translation of a timeless code into lived reality.**
 
 **The agents have their identity. Now we are looking for their job.**
+
+---
+
+![Pumping Space and Time. Quantum Decoherence, Time, Cosmic Expansion. Three rows: as the pump inflates the Closed Infinity φ through 1.6, 1.61 and 1.618, the interfering waves separate (decoherence), the clock hand moves forward (time) and the globe expands (space). Three effects. One mechanism. Pumped with energy, the Closed Infinity releases its digits one by one. Through arithmetic with our numbers, this unfolding produces decoherence, drives time and expands the universe.](assets/Pumping-Space-And-Time.png)
 
 ---
 
