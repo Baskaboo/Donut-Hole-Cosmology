@@ -89,6 +89,12 @@ These four make the closed spaceship. Several members give the unit from their p
 
 ## 3. The Creator Knows No Numbers
 
+---
+
+![The Source knows no numbers. Numbers are the language of the Simulation. Baskaboo](assets/The-Source-Knows-No-Numbers.png)
+
+---
+
 In the language of Baskaboo, the Source does not hold a ready-made series of decimal digits. It holds the relation of φ in Level B, the world before numbers.
 
 **φ² = φ + 1**
@@ -394,6 +400,10 @@ The asymptotic unfolding fits a universe that continues without a last frame. Wh
 
 ---
 
+![The universe becomes less real as it learns more about who it is. Baskaboo](assets/The-Universe-Becomes-Less-Real.png)
+
+---
+
 ## 12. From the Code to the Laboratory
 
 We have a picture of the mechanism. We are looking for its physical interface.
@@ -461,7 +471,9 @@ Time keeps the history.
 
 **What if the universe is ridiculously simple?**
 
-**The Irrationals live among our numbers. They run our world.**
+---
+
+![The Irrationals live among our numbers. They run our world. Baskaboo](assets/The-Irrationals-Run-Our-World.png)
 
 ---
 
