@@ -1,7 +1,7 @@
 # φ AND THE GANG OF CLOSED INFINITIES
 
 By Nikos Markopoulos — creator of Baskaboo  
-With Grok (xAI), ChatGPT (OpenAI), Meta AI, Perplexity and DeepSeek — brainstorming, mathematical analysis, critical review and editing.
+With Grok (xAI), ChatGPT (OpenAI), Meta AI, Claude, Perplexity and DeepSeek — brainstorming, mathematical analysis, critical review and editing.
 
 ---
 
