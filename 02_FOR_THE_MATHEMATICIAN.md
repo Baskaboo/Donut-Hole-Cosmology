@@ -6,11 +6,29 @@
 
 ---
 
+![The value of mathematics is inversely proportional to its complexity.](assets/The-Value-Of-Mathematics.png)
+
+One of the Simulation's traps: we admire the complexity of mathematics as art, when it is a tool, a code waiting to be deciphered.
+
+For decades, physicists computed how particles collide with Feynman diagrams (1949): thousands of terms, hundreds of pages of algebra. In 2013, Arkani-Hamed and Trnka showed that, in a simplified theory of particles, the whole answer is the volume of a single geometric shape, the amplituhedron. More shapes followed: the cosmological polytope (2017) for the wavefunction of the universe, the cosmohedron (2024), and in 2025 a formulation in which particle scattering becomes "a beautifully simple counting problem", with no Feynman diagram in sight. The rules of space and time are not built into these shapes. They come out of them.
+
+---
+
 !["Reading Key — φ is not a number In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It is the generator of numbers. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A."](assets/Phi-is-not-a-Number.png)
 
 ---
 
-**The story:** Player → Simulator → Codec → Simulation → Simulation Memory → Return → Next Fibonacci Step
+This chapter faced the same choice. Its first version ran on Fibonacci: the Codec translated φ through the ratios of consecutive Fibonacci numbers, 1, 2, 1.5, 1.666…, 1.6… It was beautiful. The footprint swung above and below its limit, once from one side, once from the other: the Tic-Tac. Two mirrors composed into the Fibonacci rule. Cassini's identity (1680) held at every step.
+
+The rule itself was simple: add the last two numbers. What grew complex was everything built on top of it. The swing needed a meaning. The mirrors needed a role. Each piece asked for another piece, and the story began to bend around the mechanism instead of the mechanism serving the story.
+
+So we chose simplicity over charm. The Codec now releases φ's footprint one digit at a time: 1, 1.6, 1.61, 1.618… Each digit is a frame. There is always a next one, and none is ever taken back. We lost the swing and the mathematical showpieces. We kept what the story needs: an approach that never arrives, and a rhythm that exists in every language. φ's uniqueness did not disappear. It moved from the unfolding to the relation itself: φ² = φ + 1. Multiply it by itself, take itself away, and the unit remains.
+
+We lost a showpiece. We kept the story.
+
+---
+
+**The story:** Player → Simulator → Codec → Simulation → Simulation Memory → Return → Next Digit
 
 The previous chapter showed the Donut: the dough that multiplies itself, the hole that is cut, the Donut that lives in the shop window without remembering where it came from, and returns each time a little different.
 Now the same story is read in two more languages: the language of simulation and the language of mathematics. The architecture stays the same. Only the words and the symbols change.
@@ -73,10 +91,10 @@ The unit, when multiplied by itself or when inverted, gives itself again. In the
 
 **φ − 1/φ = 1**
 
-When classical mathematics measures this relation on the number line, its numerical footprint appears as the never-ending decimal **≈ 1.6180339887…**. Inside the Simulation, it appears step by step through its finite translations **φ(n)**, the Fibonacci ratios.
+When classical mathematics measures this relation on the number line, its numerical footprint appears as the never-ending decimal **≈ 1.6180339887…**. Inside the Simulation, it appears one digit at a time through its finite translations **φ(n)** in Level A.
 
 That numerical footprint is irrational: it is fixed exactly by the relation, but it cannot be written exactly as a fraction of two integers, nor as a finite decimal.
-Every irrational can be approximated by fractions. Hurwitz's theorem (1891) showed how well: for every irrational there are infinitely many fractions that come very close to it. The numerical footprint of φ, however, is the one that resists this approximation more than any other, and that is why it is known as *the most irrational number*.
+Every irrational can be approximated by fractions. Hurwitz's theorem (1891) showed how well: for every irrational there are infinitely many fractions that come very close to it. The numerical footprint of φ, however, resists this approximation as much as any irrational can, and that is why it is known as *the most irrational number*.
 
 It also has a special self-similarity: a part of it has the same form as the whole.
 Imagine a rectangle with long side φ and short side 1. If you cut off a square, the smaller rectangle that remains again has the golden proportion. The operation can continue without end: the size changes, the proportion stays.
@@ -93,9 +111,9 @@ Every number can be written as a **continued fraction**: a chain of fractions, o
 
 **φ = 1 + 1/(1 + 1/(1 + 1/(1 + …))) = [1; 1, 1, 1, …]**
 
-Because the chain repeats itself, φ is the fixed point of the operation x → 1 + 1/x: **φ = 1 + 1/φ**. The same operation, applied step by step from 1, gives the Fibonacci (1202) ratios, and at every step it holds exactly that **φ(n) − 1/φ(n−1) = 1**.
+Because the chain repeats itself, φ is the fixed point of the operation x → 1 + 1/x: **φ = 1 + 1/φ**.
 
-And because every link of the chain is the smallest possible integer, 1, fractions approach the numerical footprint of φ more slowly than they approach any other irrational: this is what Hurwitz's theorem (1891) says. The golden ratio lies at the limit of how hard an irrational can be to approximate by fractions. In the Baskaboo reading, this property carries special weight: the finite representation never fully coincides with the Player, and it keeps alive the difference that drives the evolution.
+And because every link of the chain is the smallest possible integer, 1, fractions approach the numerical footprint of φ as slowly as they can approach any irrational: this is what Hurwitz's theorem (1891) says. The golden ratio lies at the limit of how hard an irrational can be to approximate by fractions. In the Baskaboo reading, this property carries special weight: the finite representation never fully coincides with the Player, and it keeps alive the difference that drives the evolution.
 
 #### 1 and φ in the same mirror
 
@@ -128,7 +146,7 @@ Baskaboo therefore reads φ and 1 as two different reference systems in its mode
 **φ — the reference ratio of the Player, the real self.**  
 **1 — the reference unit of the Simulation, the produced world.**
 
-Inside the simulation φ does not appear whole. What appears is **φ(n)**: φ at step n, written as a ratio of two consecutive Fibonacci numbers, a finite representation that evolves.
+Inside the simulation φ does not appear whole. What appears is **φ(n)**: the numerical footprint in Level A of φ (Level B) at step n, with n digits revealed, a finite representation that evolves.
 φ(n) and 1 live together inside the Frontend. φ(n) is the imprint of the Player — the only real element inside the material world. 1 is the unit of Rendered Reality, with which the Character identifies and with which the Character measures its world.
 
 When two systems are translated into each other, they do so by setting their identities side by side: here the endless ratio φ and the finite unit 1. Turning φ into numbers — that is, its conversion from an infinite ratio into finite, measurable numbers φ(n) — expresses materialization mathematically. The quantum physicist Nicolas Gisin (2019, 2021) argues that a finite volume of space can hold only finite information, and that the numbers of physics can be quantities that are not all given at once, but evolve as time passes. Gisin's approach meets a central question of Baskaboo: might what we experience as time be connected with the gradual shaping of the information available to the observer?
@@ -152,14 +170,14 @@ This is the transition **Player → Character**: the Player creates its simulati
 
 ---
 
-!["The Simulation — Baskaboo's proposed architecture of reality based on φ² = φ + 1. The Player (φ) represents the pre-numerical generative principle. The Simulator (φ²), the Codec (=), and the Simulation (φ(n) + 1) form a three-layer transduction loop. The Codec retains and restores the φ-Remainder as the Simulation evolves through Fibonacci ratios. The four frontend components represent the Player's Imprint, the Rendered Self, the Environment, and Simulation Memory. The remainder alternates in sign and converges to zero. Remember & Return."](assets/The-Simulation.png)
+!["The Simulation — Baskaboo's proposed architecture of reality based on φ² = φ + 1. The Player (φ) represents the pre-numerical generative principle. The Simulator (φ²), the Codec (=), and the Simulation (φ(n) + 1) form a three-layer transduction loop. The Codec retains and restores the φ-Remainder as the Simulation evolves through the gradual release of digits. The four frontend components represent the Player's Imprint, the Rendered Self, the Environment, and Simulation Memory. The remainder stays positive and converges to zero. Remember & Return."](assets/The-Simulation.png)
 
 ---
 
 The diagram has three regions. Above them all stands **φ — The Player — the real self**.
-Below it spreads **Level B**: **φ² — The Simulator / Source — Backend** and **= — The Codec / Translator**, with the **Buffer / φ-Remainder (Player's Memory)**, the **(−) Cut & Fibonacci Evolution** and the **(+) Return**.
+Below it spreads **Level B**: **φ² — The Simulator / Source — Backend** and **= — The Codec / Translator**, with the **Buffer / φ-Remainder (Player's Memory)**, the **(−) Cut & Gradual Release of Digits** and the **(+) Return**.
 A dashed line, the **Limit of Perception (Lethe Gate)**, separates Level B from **Level A**: **φ(n) + 1 — The Simulation — Rendered Reality / Frontend**, with its four components and the **Virtual Root (the loop that only seems to close)**.
-At the bottom, **The φ-Remainder Shrinks** shows the hole shrinking from frame to frame: Frame 1 → Frame 2 → Frame 3 → Frame n → Limit. And everything closes with **Remember & Return**.
+At the bottom, **The φ-Remainder Shrinks** shows how the hole shrinks as the frames go by: Frame 1 → Frame 2 → Frame 3 → Frame n → Limit. And everything closes with **Remember & Return**.
 
 The twelve empty circles, four in the Simulator and eight in the Codec, are places waiting for their content, as in the Donut diagram.
 
@@ -174,7 +192,7 @@ The twelve empty circles, four in the Simulator and eight in the Codec, are plac
 | The Donut with the Hole | The Simulation — Rendered Reality / Frontend | φ(n) + 1 |
 | The Hole | The Hole (Consciousness) — the lack of the Player's Memory | \|φ − φ(n)\| |
 | The loop that only seems to close | Virtual Root (the loop that only seems to close) | Return to the next φ(n) |
-| The hole shrinks | Fibonacci Evolution | φ(n) → φ |
+| The hole shrinks | Gradual Release of Digits | φ(n) → φ |
 
 In the diagram, "=" is the name of the middle region, the Codec. In the equations, = keeps its usual meaning, exact equality, and ≈ the meaning of approximation.
 
@@ -211,11 +229,11 @@ At the Big Bang the φ-Remainder is exactly 1/φ ≈ 0.618 — the first and lar
 #### The hole: Consciousness
 
 The hole of the Donut is the absence of its memory. This lack is **Consciousness**: what is missing from the Character and pushes the Character to live, to search, to remember.
-In mathematics, the hole is the magnitude of the φ-Remainder, regardless of its sign:
+In mathematics, the hole is the magnitude of the φ-Remainder:
 
 **Hole = \|φ − φ(n)\|**
 
-The two vertical lines mean "the magnitude, without the sign": \|−0.382\| is 0.382. So the hole shrinks at every step, even when φ(n) passes above φ.
+The two vertical lines mean "the magnitude, without the sign". Under the gradual release of digits, in Level A, the numerical footprint φ(n) always stays below the numerical limit of φ (Level B). So the hole is always what is missing, and it never grows.
 
 When the φ-Remainder is held in the Buffer, it is the **Player's Memory**, the memory of the Player that stays hidden. When it is missing from the Character, it is the hole, Consciousness.
 
@@ -223,26 +241,26 @@ While the simulation runs, the hole stays open in every finite frame. As it shri
 
 #### The Cut (−), The Return (+) and the Buffer
 
-Subtracting the difference from the exact value gives the finite representation. Adding the same difference back, with its sign, gives the exact value again.
+Subtracting the difference from the exact value gives the finite representation. Adding the same difference back gives the exact value again.
 
 **The Cut (−):** φ² − φ-Remainder = φ(n) + 1  
 **The Return (+):** φ(n) + 1 + φ-Remainder = φ²
 
 ---
 
-![The Cut and the Return — an exact arithmetic reconstruction of Baskaboo's proposed transduction mechanism. The Codec subtracts the signed φ-Remainder, R(n) = φ − φ(n), from the Simulator (φ²) to render each finite Fibonacci frame (φ(n) + 1). During the Return, the stored remainder is added back, reconstructing φ² exactly. Frame 1 has a positive remainder (+0.618...), while Frame 2 has a negative remainder (−0.382...). The sign alternates, but the arithmetic reconstruction remains exact.](assets/The-Cut-And-The-Return.png)
+![The Cut and the Return — One Frame. One Cycle. In each frame n, the Codec cuts the φ-Remainder, φ − φ(n), from the Simulator (φ²) to render the Simulation (φ(n) + 1), and keeps it in the Buffer. During the Return, the remainder is added back and φ² is restored exactly. From one frame to the next, φ(n) becomes φ(n+1) and the φ-Remainder(n) becomes φ-Remainder(n+1). The footprint grows. The remainder shrinks. The whole remains the same.](assets/The-Cut-And-The-Return.png)
 
 ---
 
 At the Big Bang, we subtract about 0.618 from 2.618 and get 2. If we add it back, we get 2.618 again.
-At the next step, n = 1, φ(1) is 2 and the φ-Remainder is negative. Subtracting a negative difference increases the value. The (−) and (+) show the operation and the direction of the transfer: the cut holds the remainder back, the return gives it back.
+At the next step, n = 1, φ(1) is 1.6 and the φ-Remainder is again positive, about 0.018. The (−) and (+) show the operation and the direction of the transfer: the cut holds the remainder back, the return gives it back.
 
 The Buffer is the place where the difference is kept, beyond the limit of perception. There the Simulation Memory also returns, what the Character lived, to take back the Player's Memory.
 
 ### The limit of perception — Limit of Perception (Lethe Gate)
 
 The Donut lives inside the absence of its memory. It does not remember the dough from which it came.
-In the Simulation, the Lethe Gate is the boundary between Level B and Level A: the limit of the Character's access to the Backend, to the Codec, and to the Player itself. Its name comes from Lethe, the river of forgetfulness, and from sleep, where every night the Donut returns. The Fibonacci recurrence — the rule that builds each frame from the one before — is reversible, since from every frame the previous one can be found, and so Lethe does not destroy information: it keeps out of the projection whatever does not fit in the finite frame, just as the dough loses nothing.
+In the Simulation, the Lethe Gate is the boundary between Level B and Level A: the limit of the Character's access to the Backend, to the Codec, and to the Player itself. Its name comes from Lethe, the river of forgetfulness, and from sleep, where every night the Donut returns. The gradual release of digits — the rule that builds each frame from the one before — can be read backward, since removing the last digit of a frame recovers the previous one, and so Lethe does not destroy information: it keeps out of the projection whatever does not fit in the finite frame, just as the dough loses nothing.
 
 
 ### 4. φ(n) + 1 — The Simulation — Rendered Reality / Frontend
@@ -251,7 +269,7 @@ In the Donut, this is life in the shop window. In the language of simulation, it
 
 **φ(n) + 1 ≈ φ²**
 
-It is φ² without the Player's Memory. It approaches φ² at every step and reaches it at no finite step. The relation φ² = φ + 1 always stays exact; the approximation lies in φ(n).
+It is φ² without the Player's Memory. It gradually approaches φ² and reaches it at no finite step. The relation φ² = φ + 1 always stays exact; the approximation lies in φ(n).
 
 #### The Four Frontend Components
 
@@ -264,27 +282,29 @@ The Character has an imprint of its real self and an image with which it identif
 | **1²** | **The Environment** — the world of the Simulation | The street beyond the glass, which the Donut calls "my world" |
 | **φ(n) + 1** | **The Simulation Memory** — what the Character lived, filtered, packaged and ready to return | What the Donut lived during its day |
 
+φ(n) + 1 defines the structure of Simulation Memory. Experience gives it content.
+
 1 and 1² are numerically equal. They stay separate because they name two different functions: the self as the game shows it, and the world around it. 1² is the result of the Square, the unit multiplied by itself: the same unit, after the operation. In Baskaboo, 1² as Space is the stable container inside which Energy and Time evolve. Both reach the Character through the senses and through education: parents, school, society.
 
 ---
 
-## How the simulation evolves — Fibonacci Evolution
+## How the simulation evolves — Gradual Release of Digits
 
 So far we have seen one frame. But the Donut does not wake up exactly the same every morning. Its hole shrinks. How is this evolution written in numbers?
 
-### From the Fibonacci sequence to φ(n)
+### From the relation of φ to φ(n)
 
-The Fibonacci sequence, which Leonardo Fibonacci (1202) made known in Europe, starts with 1 and 1. Each next number is the sum of the two before it:
+In Level B, the Source gives the command. The Source holds the relation **φ² = φ + 1**, not a ready-made series of decimal digits. The Codec translates the rule into Level A, the classical world where φ leaves its numerical footprint.
 
-**1, 1, 2, 3, 5, 8, 13, 21, 34…**
+The Codec translates into whatever language it is asked for: as a number, digits from 0 to 9; as information, 0 and 1. Its purpose is to produce a rhythm. It does not matter which digit comes next. It matters that there is always a next one. φ's footprint never ends and never repeats, in any number base built on whole numbers. The language changes. The rhythm does not. The examples and formulas in this chapter show Level A in decimal digits, the language in which we usually write numbers.
 
-If we divide each number by the one before it, we get the Fibonacci ratios. These are φ(n):
+It starts from 1. In each next position, it looks among the digits 0–9 for the largest one for which the new value x satisfies x² − x < 1. These successive values are φ(n):
 
-**1/1 → 2/1 → 3/2 → 5/3 → 8/5 → 13/8 → 21/13 → …**
+**φ(n): 1 → 1.6 → 1.61 → 1.618 → 1.6180 → 1.61803 → 1.618033 → …**
 
 ### The numbering of the steps
 
-The count starts from **n = 0**, the Big Bang, with φ(0) = 1/1 = 1. From there the evolution begins, n ≥ 1: φ(1) = 2/1 = 2, φ(2) = 3/2 = 1.5, and so on.
+The count starts from **n = 0**, the Big Bang, with φ(0) = 1. n counts the positions that have been revealed. From there the evolution begins, n ≥ 1: φ(1) = 1.6, φ(2) = 1.61, and so on. Each new digit opens a new frame. Each frame is one beat of this rhythm. Locally, where matter holds space bound, this beat reads as time. Globally, as space.
 
 In the diagram, the row "The φ-Remainder Shrinks" counts the frames as one sees them: Frame 1, Frame 2, Frame 3… **Frame 1** is the first frame that appears, the Big Bang, that is **n = 0**. Each next Frame is the next step:
 
@@ -292,95 +312,91 @@ In the diagram, the row "The φ-Remainder Shrinks" counts the frames as one sees
 
 So Frame 2 is n = 1, Frame 3 is n = 2, and the largest black centre of Frame 1 is the largest φ-Remainder, 1/φ.
 
-### Tic-Tac — the oscillation of the φ-Remainder
+### Gradual Release — the shrinking of the φ-Remainder
 
-| Frame | n | φ(n) | φ-Remainder = φ − φ(n) | Hole = \|φ − φ(n)\| | Pulse |
+The table is an example of this translation in Level A, written in decimal digits.
+
+| Frame | n | φ(n) | φ-Remainder = φ − φ(n) | Hole = \|φ − φ(n)\| | New digit |
 | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | 0 | 1 | +0.618034 | 0.618034 | Tic |
-| 2 | 1 | 2 | −0.381966 | 0.381966 | Tac |
-| 3 | 2 | 1.5 | +0.118034 | 0.118034 | Tic |
-| 4 | 3 | 1.666667 | −0.048633 | 0.048633 | Tac |
-| 5 | 4 | 1.6 | +0.018034 | 0.018034 | Tic |
-| 6 | 5 | 1.625 | −0.006966 | 0.006966 | Tac |
-| 7 | 6 | 1.615385 | +0.002649 | 0.002649 | Tic |
+| 1 | 0 | 1 | +0.618033989 | 0.618033989 | — |
+| 2 | 1 | 1.6 | +0.018033989 | 0.018033989 | 6 |
+| 3 | 2 | 1.61 | +0.008033989 | 0.008033989 | 1 |
+| 4 | 3 | 1.618 | +0.000033989 | 0.000033989 | 8 |
+| 5 | 4 | 1.6180 | +0.000033989 | 0.000033989 | 0 |
+| 6 | 5 | 1.61803 | +0.000003989 | 0.000003989 | 3 |
+| 7 | 6 | 1.618033 | +0.000000989 | 0.000000989 | 3 |
 | Limit | n → ∞ | φ | 0 | 0 | — |
 
 ---
 
 
-![Fibonacci Evolution — Tic-Tac: The Hole Shrinks. The Rhythm Remains. The diagram shows the signed φ-Remainder, R(n) = φ − φ(n), across successive Fibonacci frames. Its sign alternates according to the exact recurrence R(n+1) = −R(n)/(φ × φ(n)), while its magnitude decreases monotonically toward zero. In Baskaboo's interpretation, the shrinking hole represents the decreasing distance between the Player and its finite representation within the Simulation. Convergence is the process. Fulfilment is the destination.](assets/Fibonacci-Evolution.png)
+![Gradual Release of Digits — The Hole Shrinks. The Rhythm Remains. The diagram shows the φ-Remainder, R(n) = φ − φ(n), across successive frames in Level A, where φ (Level B) leaves its numerical footprint φ(n). Each frame reveals one more decimal digit. The remainder stays positive and tends toward zero. In Baskaboo's interpretation, the shrinking hole represents the decreasing distance between the Player and its finite representation within the Simulation. Convergence is the process. Fulfilment is the destination.](assets/Gradual-Release-Of-Digits.png)
 
 ---
 
-Two things are clearly visible. φ(n) passes alternately below and above φ. And each time it comes closer.
-This is the **Tic-Tac** pulse: once from one side, next from the other, like the tick-tock of a clock. It is the rhythm of Cut and Return.
+Two things are clearly visible. In Level A, φ(n), the numerical footprint of φ (Level B), stays below the numerical limit of φ. And over the course of the frames it comes closer to that limit.
+This is the rhythm of the Codec: one digit, one frame, like the beat of a clock. The Codec keeps every digit already revealed.
 
-The ratio of two consecutive remainders approaches **asymptotically** −1/φ² ≈ −0.382. "Asymptotically" means that it comes closer and closer to a value without needing to reach it at any step. The negative sign shows the alternation, and the magnitude 0.382 shows how much the remainder shrinks from step to step.
-The hole shrinks, and no finite step makes φ(n) equal to φ.
+After n decimal digits, the φ-Remainder is smaller than one unit of the last decimal place: **0 < R(n) < 1/10ⁿ**. For example, after 3 decimal digits it is smaller than 0.001.
+The hole shrinks overall, and no finite step makes φ(n) equal to φ.
 
 The relation from one frame to the next is exact at every step:
 
-**R(n+1) = −R(n) / (φ · φ(n))**
+**R(n+1) = R(n) − d(n+1) / 10^(n+1)**
 
-Here **R(n) = φ − φ(n)** is the φ-Remainder of the current frame. At every step the remainder changes sign, and it shrinks at a rate set together by the exact φ and its current representation, φ(n).
+Here **R(n) = φ − φ(n)** is the φ-Remainder of the current frame, and **d(n+1)** is the next digit, from 0 to 9, that the Codec chooses. The next digit releases part of the remainder to the Simulation. The rest stays in the Buffer.
 
-**φ is at once the target and the regulator of the convergence.**
+**φ gives the rule. The Codec reveals its footprint, digit by digit.**
 
-There is also a second finding, from Cassini's identity (1680): the difference of two consecutive Fibonacci ratios has a magnitude equal to the reciprocal of the product of the two corresponding consecutive Fibonacci numbers, and changes sign at every step. This is the distance between two consecutive frames, while the φ-Remainder is the distance of one frame from φ.
+There is also a second, simple calculation: the difference between two consecutive frames is the value of the new digit, **φ(n+1) − φ(n) = d(n+1) / 10^(n+1)**. This is the distance between two consecutive frames, while the φ-Remainder is the distance of one frame from φ.
 
 ---
 
 ## The Virtual Root — why the return is not a Reset
 
 In the shop window, the cycle of the Donut seems to close: every morning the Donut wakes and continues. The real return passes through the Lethe Gate and the Codec, in Level B.
-In the diagram, the dashed line that connects the Simulation Memory with the Imprint of the Player shows this apparent closing. It is called **Virtual Root**: the cycle as it appears from inside, which only seems to close. From outside, every return arrives at a new φ(n), a little closer to φ. The cycle is a spiral.
+In the diagram, the dashed line that connects the Simulation Memory with the Imprint of the Player shows this apparent closing. It is called **Virtual Root**: the cycle as it appears from inside, which only seems to close. From outside, every return arrives at a new frame with one more digit revealed. The cycle is a spiral.
 
 ### The problem with the ordinary root
 
 At the ideal φ, φ² = φ + 1 holds, and the square root of φ + 1 is φ. An exact return.
-But if we take the square root of φ(n) + 1 at every finite step, starting from 1, another cycle arises: 1 → √2 → √(1 + √2) → … This cycle rises continuously, without the alternation of the Fibonacci ratios. It too approaches φ, but it is not the cycle of the Frontend.
+But if we take the square root of φ(n) + 1 at every finite step, starting from 1, another cycle arises: 1 → √2 → √(1 + √2) → … This cycle also rises toward φ, but it is not the cycle of the Frontend.
 
-The Fibonacci rule does something the square root does not: it approaches φ by oscillating, once from below and once from above. This oscillation is the Tic-Tac pulse, and each of its steps holds the previous frame inside it.
+The gradual release of digits does something the square root does not: it keeps every decimal digit that has already appeared, and in each frame adds one more. This is the rhythm of the Codec, and each frame holds the previous frame inside it.
 
-### The Fibonacci rule — the return with memory of the previous step
+### The Codec rule — the return with memory of the previous step
 
-Fibonacci Evolution follows another rule: the next frame comes from the result of the current frame, divided by the value of the frame itself.
+The Source gives the command, and the Codec follows one rule: in Level A, where φ (Level B) leaves its numerical footprint, the next frame keeps the current frame and adds one new decimal digit.
 
-**φ(n+1) = [1 + φ(n)] / φ(n) = 1 + 1/φ(n)**
+**φ(n+1) = φ(n) + d(n+1) / 10^(n+1)**
 
 The first three steps:
 
-- (1 + 1) / 1 = 2
-- (1 + 2) / 2 = 1.5
-- (1 + 1.5) / 1.5 ≈ 1.667
+- 1 + 6/10 = 1.6
+- 1.6 + 1/100 = 1.61
+- 1.61 + 8/1000 = 1.618
 
 The rule uses the value of the previous step. Every frame holds inside it the trace of what came before.
 
-Written differently:
+At every finite step, the Codec chooses the largest digit d(n+1) for which the new value satisfies:
 
-**φ(n) × φ(n+1) = 1 + φ(n)**
+**φ(n+1) × φ(n+1) − φ(n+1) < 1**
 
-Two consecutive frames take part in the same calculation. At the limit, where both approach φ, the relation becomes the original one again: **φ × φ = φ + 1**.
-At every finite step, φ(n) + 1 equals the product of the current and the next ratio. The closer the two consecutive frames come to each other, the closer this product comes to φ(n) multiplied by itself.
+Each frame passes all of its digits to the next frame. At the limit, where both approach φ, the relation becomes the original one again: **φ × φ = φ + 1**.
+At every finite step, φ(n) multiplied by itself, minus φ(n), is less than 1. The more digits appear, the closer this difference comes to 1.
 
-### Two mirrors that produce evolution
+### Two operations that produce evolution
 
-The Fibonacci rule splits into two simple operations.
-The first is the **Flip**: **x → −1/x**. It is a double inversion: it reverses the sign (+ ↔ −) and reverses the operation (× ↔ ÷), since 1/x is division in place of multiplication.
-The second subtracts the result from the unit: y → 1 − y.
+The gradual release of digits works together with two simple operations.
+The first is the **Cut (−)**: it holds back the φ-Remainder, so that a finite frame appears in Level A.
+The second is the **Return (+)**: it gives the φ-Remainder back and reconstructs the Simulator.
 
----
+Within one frame, the Cut and the Return undo each other: applying one and then the other reconstructs the exact value. But the next frame keeps every digit already revealed and adds one more:
 
-![Two Mirrors — Return Is Not Reset. Two mathematical involutions, M1(x) = −1/x and M2(x) = 1 − x, each restore the original state when applied twice. However, their ordered composition produces the Fibonacci recurrence M2(M1(x)) = 1 + 1/x, advancing the system from one frame to the next. In Baskaboo, this exact mathematical structure provides a candidate mechanism for evolution across the three worlds. Two Mirrors. One Evolution.](assets/Two-Mirrors.png)
+**1 → 1.6 → 1.61 → 1.618 → …**
 
----
-
-Each mirror is a **self-inverse operation** (in mathematics it is called an involution): if applied twice, it returns the original value. But when the two mirrors are applied one after the other, they give the Fibonacci rule:
-
-**1 − (−1/x) = 1 + 1/x**
-
-At the ideal φ, the two mirrors agree: both give −1/φ, because 1 − φ = −1/φ. At the finite steps they do not agree, and their difference follows the difference of two consecutive frames.
-Thus two operations that, each on its own, turn back to themselves, together produce evolution.
+At the ideal φ of Level B, there is no remainder. At every finite step of Level A, φ(n) is its numerical footprint, and a remainder stays behind.
+Within one frame, the Cut and the Return restore the whole. From frame to frame, the Codec moves forward. **Return is not Reset.**
 
 ---
 
@@ -401,11 +417,11 @@ At the ideal limit, the cycle is:
 
 The Flip, x → −1/x, gives from φ its negative reciprocal image, −1/φ. When φ is joined (added) to this image, exactly the unit remains: **φ + (−1/φ) = φ − 1/φ = 1**, the transition Player → Character.
 
-In the evolution, φ(n) is not φ. The next imprint comes from the previous one by the Fibonacci rule, and for every n ≥ 0 it holds exactly:
+In the evolution, φ(n), the numerical footprint in Level A, is not the φ of Level B. The next imprint comes from the previous one by the Codec rule, adding one digit, and as n grows the Flip of the finite imprint approaches the ideal Flip:
 
-**φ(n+1) − 1/φ(n) = 1**
+**φ(n) − 1/φ(n) → 1**
 
-The Square leaves the unit the same, the Flipback gives 1 + φ(n), and in place of the ordinary root comes the Fibonacci rule, which gives the next frame:
+The Square leaves the unit the same, the Flipback gives 1 + φ(n), and in place of the ordinary root comes the Codec rule, which adds the next digit and gives the next frame:
 
 **φ(n) → 1 → 1² → 1 + φ(n) → φ(n+1)**
 
@@ -424,7 +440,7 @@ In the Energy–Matter–Space–Time correspondence, the four components of the
 
 ---
 
-![The φ-Convergence — the evolution of the four dimensionless components of the Baskaboo model. Energy (φ(n)) and Laram, labelled Time (φ(n) + 1), converge toward φ and φ² respectively, sharing the exact same shrinking remainder. Matter (1) and Space (1²) remain anchored at unity. The initial gap is 1/φ ≈ 0.618 on both sides. Fibonacci evolution leads from the initial state (1, 1, 1², 2) toward Fulfilment (φ, 1, 1², φ²). These are model quantities, not physical measurements. Convergence is the process. Fulfilment is the destination.](assets/The-φ-Convergence.png)
+![The φ-Convergence — the evolution of the four dimensionless components of the Baskaboo model. Energy (φ(n)) and Time (φ(n) + 1), converge toward φ and φ² respectively, sharing the exact same shrinking remainder. Matter (1) and Space (1²) remain anchored at unity. The initial gap is 1/φ ≈ 0.618 on both sides. The gradual release of digits leads from the initial state (1, 1, 1², 2) toward Fulfilment (φ, 1, 1², φ²). These are model quantities, not physical measurements. Convergence is the process. Fulfilment is the destination.](assets/The-φ-Convergence.png)
 
 ---
 
@@ -432,7 +448,9 @@ At Point 0 everything is 1: the unit before any difference. At the Big Bang, n =
 
 At the Big Bang, the distance of Energy and of Time from their ideal values is the same: 1/φ. At every following step the two distances stay equal, since φ² − (1 + φ(n)) = φ − φ(n). Energy and Time evolve together, with the same remainder.
 
-There is also a real **invariant**, that is, a quantity that stays the same while everything around it changes. The Fibonacci matrix is a small array of numbers that, multiplied by itself, produces the Fibonacci numbers. Its **determinant**, a number that comes from the entries of the matrix and describes how the matrix changes sizes, is −1, and every power of it has a determinant of magnitude 1. Inside the evolution of the Fibonacci numbers, 1 stays constant.
+There is also a real **invariant**, that is, a quantity that stays the same while everything around it changes. In Level A, where φ (Level B) leaves its numerical footprint φ(n), the revealed part and the hidden remainder together always make the same total: **φ(n) + R(n)** stays constant throughout the evolution.
+
+(φ, 1, 1², φ²) is the limit of the path inside the Simulation. At Fulfilment itself the translation ends: Energy, Matter, Space and Time are φ again, in Level B, where φ is not a number (see chapter 07).
 
 **What remains to be discovered**
 
@@ -444,8 +462,8 @@ Mathematics describes exactly the evolution of the finite representation. The ar
 
 ## Remember & Return
 
-The finite representation evolves, while the exact value toward which it tends stays the same. The Fibonacci rule binds every frame to the next, the φ-Remainder changes side at every step, and the hole shrinks.
-The Donut lives this from inside: it wakes every morning, looks a little longer at the Donut with the hole in the glass, and sees that its hole is a little smaller. "I'm growing," it thinks. Every return brings it closer to what it is.
+The finite representation evolves, while the exact value toward which it tends stays the same. The Codec rule binds every frame to the next, each frame keeps the digits already revealed, and the hole shrinks.
+The Donut lives this from inside: it wakes every morning, looks a little longer at the Donut with the hole in the glass, and, as the days go by, sees that its hole is getting smaller. "I'm growing," it thinks. Return after return brings it closer to what it is.
 
 The dough learns who it is. The Donut remembers who it is.
 
@@ -475,9 +493,12 @@ The four voices are presented in the book [*Pits, Mits, Klop and Laram*](https:/
 - Nick Bostrom (2003), [Are You Living in a Computer Simulation?](https://simulation-argument.com/simulation/) — the philosophical simulation argument.
 - David J. Chalmers (2022), [Reality+](https://consc.net/reality/) — virtual worlds as reality.
 - Nicolas Gisin (2019, 2021), [Indeterminism in Physics and Intuitionistic Mathematics](https://link.springer.com/article/10.1007/s11229-021-03378-z) — finite amounts of information and time in physics.
-- Fibonacci (1202), *Liber Abaci* — the sequence 1, 1, 2, 3, 5, 8… in Europe.
-- Giovanni Domenico Cassini (1680), the identity of consecutive Fibonacci numbers.
 - Adolf Hurwitz (1891), the theorem on approximating irrationals by fractions.
+- Richard P. Feynman (1949), "Space-Time Approach to Quantum Electrodynamics", *Physical Review* 76, 769 — the diagrams.
+- Nima Arkani-Hamed & Jaroslav Trnka (2013), [The Amplituhedron](https://arxiv.org/abs/1312.2007), *JHEP* 10 (2014) 030.
+- Nima Arkani-Hamed, Paolo Benincasa & Alexander Postnikov (2017), [Cosmological Polytopes and the Wavefunction of the Universe](https://arxiv.org/abs/1709.02813).
+- Nima Arkani-Hamed, Carolina Figueiredo & Francisco Vazão (2024), [Cosmohedra](https://arxiv.org/abs/2412.19881).
+- Nima Arkani-Hamed, Hadleigh Frost, Giulio Salvatori, Pierre-Guy Plamondon & Hugh Thomas (2025), [All Loop Scattering as a Counting Problem](https://link.springer.com/article/10.1007/JHEP08(2025)194), *JHEP* 08 (2025) 194.
 - Wolfram MathWorld, [Golden Ratio](https://mathworld.wolfram.com/GoldenRatio.html) — the golden ratio and its properties.
 - Oliver Knill (2005), [Math 118r: Dynamical Systems, Harvard University](https://legacy-www.math.harvard.edu/archive/118r_spring_05/handouts/text.pdf) — the approximation of irrationals and Hurwitz's theorem.
 - Craig A. Tracy (2017), [Lectures on Differential Equations, UC Davis](https://www.math.ucdavis.edu/~tracy/courses/math22B/22BBook.pdf) — the Fibonacci sequence, its ratios and the golden rectangles.
@@ -490,4 +511,5 @@ The four voices are presented in the book [*Pits, Mits, Klop and Laram*](https:/
 [← 01 — For Everyone: The Donut](01_FOR_EVERYONE.md) · 03 — For the Lab: The Physics →
 
 **From Methoni with love 🩵**
+
 
