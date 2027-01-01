@@ -29,7 +29,7 @@
 
 Imagine a book that writes its own pages. The book exists from the moment its rule exists. Its pages, however, are written one at a time. The hero lives inside every page. Meets people. Makes choices. Gains experience. Learns. When a page is complete, the essence of what was lived returns to the Source. The next page is not written independently of the previous one. It carries whatever was worth keeping. The rule does not change. The story evolves. This is the world of Baskaboo. The book knows how to write itself. It has not yet lived its story.
 
-## 2. The Creator does not know decimals
+## 2. The Source Knows No Numbers
 
 In Level B, the rule of the book is the relation of φ:  
 **φ² = φ + 1**  
@@ -45,7 +45,7 @@ And it goes on without end. The relation is simple. Its numerical representation
 We have found a way to describe the whole of φ, the relation of Level B, with one symbol and a short rule. That solves the problem of describing it. It does not mean we have carried out every step the rule can produce. The same happens with a book on our shelf. We own it. That does not mean we have read it. It does not mean we have gained its knowledge. We may not even have opened it.  
 
 ***Owning a possibility is one thing. Realizing it is another.***  
-That is why we say: **the Creator does not know decimals.** This is not a lack of knowledge. It is a different way of being organized: it keeps the rule, not a warehouse of ready-made pages. The Simulator / Source does not use numbers: numbers and the mathematics that describes them belong to the Simulation.
+That is why we say: **the Source knows no numbers.** This is not a lack of knowledge. It is a different way of being organized: it keeps the rule, not a warehouse of ready-made pages. Numbers are the language of the Simulation.
 
 ## 3. The gradual release
 
@@ -57,7 +57,7 @@ There is only one rule:
 **The next frame keeps every digit already revealed and adds one new digit.**  
 The Source gives the command. The **Codec / Translator "="** sits below Level B, between Level B and Level A, and translates into whatever language it is asked for: as a number, digits from 0 to 9; as information, 0 and 1. The only purpose of the Codec is to produce a rhythm. It does not matter which digit comes next. It matters that there is always a next one. No digit is ever taken back. In Level A, over the course of the frames, the footprint of φ (Level B) approaches its limit only from below. No finite frame ever reaches it.
 
-This example writes Level A in decimal digits, with the ten digits we use every day. In Level A, the footprint of φ (Level B) never ends and never repeats, in any number base built on whole numbers: a number base is a way of writing numbers, for example with ten digits or with two. In the base φ of Bergman (1957), φ's own language, φ is written simply as 10: no next digit, no time. Time begins with translation. The language changes. The rhythm does not.
+This example writes Level A in decimal digits, with the ten digits we use every day. In Level A, the footprint of φ (Level B) never ends and never repeats, in any number base built on whole numbers: a number base is a way of writing numbers, for example with ten digits or with two. In the base φ of Bergman (1957), φ's own language, the footprint of φ is written simply as 10: two digits, no next digit, no time. Time begins with translation. The language changes. The rhythm does not.
 
 ### The ball and the pump
 
@@ -78,7 +78,7 @@ In the simulations we build, the Player is biological. The Character is made of 
 | **=** | The Codec / Translator (below Level B, between Level B and Level A) |
 | **φ(n) + 1** | The Simulation (Level A) |
 
-The Player never appears in person in the world of the Simulation. It exists inside the Character as φ(n), its finite footprint. The Character desires. Thinks. Chooses. Acts. The Character believes everything starts from within. The Character does not know that it is the Player who plays through them. This limit of perception is the **Lethe Gate** — the Gate of Forgetting. The Character does not need to know the Player in order to evolve toward it. The Codec keeps the digits already revealed and does not know the future digits, and yet, in Level A, the path leads toward the limit of φ(n), the numerical footprint of φ (Level B). **The destination is built into the rule.** Forgetting does not erase life. It hides the origin.  
+The Player never appears in person in the world of the Simulation. It exists inside the Character as φ(n), its finite footprint. The Character desires. Thinks. Chooses. Acts. The Character believes everything starts from within. The Character does not know that it is the Player who plays through them. This limit of perception is the **Lethe Gate** — the Gate of Forgetting. The Character does not need to know the Player in order to evolve toward it. The Codec keeps the digits already revealed. It does not need to store the digits that follow. And yet, in Level A, the path leads toward the limit of φ(n), the numerical footprint of φ (Level B). **The destination is built into the rule.** Forgetting does not erase life. It hides the origin.  
 ***The Character remembers their life. Not who they are.***
 
 ## 5. The News Feed — The package of possibilities
@@ -120,9 +120,9 @@ In this cycle, the φ of Level B has two roles:
 ### The structural mechanism
 
 In Level A, where φ (Level B) leaves its numerical footprint, the φ-Remainder is the difference between the limit of φ(n) and φ(n) itself:  
-**R(n) = φ − φ(n)**  
+**φ-Remainder(n) = φ − φ(n)**  
 Its evolution follows an exact law:  
-**R(n+1) = R(n) − d(n+1) / 10^(n+1)**  
+**φ-Remainder(n+1) = φ-Remainder(n) − d(n+1) / 10^(n+1)**  
 Here, in Level A written in decimal digits, d(n+1) is the next digit, and dividing by 10^(n+1) puts it in the next decimal place. The footprint approaches its limit only from below. The φ-Remainder stays positive and tends to zero. If the next digit is 0, a new frame opens and the remainder stays as it is.  
 **One digit. One frame.**  
 The hole shrinks overall. The rhythm stays.
@@ -133,7 +133,7 @@ Inside every frame an experience is born. Its essence returns to the Source and 
 
 ### What is time?
 
-Every frame has its place in the succession: **n = 0, 1, 2, 3, 4…** Each frame is one beat of the Codec's rhythm. Locally, where matter holds space bound, this beat reads as time. Globally, as space. In Level A, forward, the distance of φ(n) from the limit tends to zero. On paper, we can recover the previous frame by removing the last digit, but inside the Simulation no revealed digit is ever taken back. Simulation Memory only grows, so time has a direction. The quantity **φ(n) + 1**, the Simulation Memory, evolves differently in Level A: **2 → 2.6 → 2.61 → 2.618…** It approaches its limit from below and converges. It is not the time that has already passed. And there is lived experience, which does not yet have a mathematical description. The succession of frames is one thing. Time inside the frame is another. How they connect to measurable physical time remains to be defined.  
+Every frame has its place in the succession: **n = 0, 1, 2, 3, 4…** Each frame is one beat of the Codec's rhythm. Locally, where matter holds space bound, this beat reads as time. Globally, as space. In Level A, forward, the distance of φ(n) from the limit tends to zero. On paper, we can recover the previous frame by removing the last digit, but inside the Simulation no revealed digit is ever taken back. Every revealed digit becomes part of the structure of Simulation Memory, and none is ever removed. That is why time has a direction. The quantity **φ(n) + 1**, the Simulation Memory, evolves differently in Level A: **2 → 2.6 → 2.61 → 2.618…** It approaches its limit from below and converges. It is not the time that has already passed. And there is lived experience, which does not yet have a mathematical description. The succession of frames is one thing. Time inside the frame is another. How they connect to measurable physical time remains to be defined.  
 *Perhaps time is the unfolding of a timeless relation.*
 
 ## 7. Remember & Return — What returns to the Source?
@@ -198,4 +198,5 @@ The Simulator offers the possibilities. The Player chooses. The Character lives.
 *With contributions by Grok and ChatGPT · Reviewed by Claude*   
 
 **From Methoni with love 🩵** 
+
 
