@@ -19,7 +19,7 @@
 
 ---
 
-![The Rule Is Timeless — The story is not. A philosophical statement expressing Baskaboo's distinction between the timeless generative rule and the unfolding of lived experience.](assets/The-Rule-Is-Timeless.png)
+![The rule is timeless. The story is not. Baskaboo. A philosophical statement expressing Baskaboo's distinction between the timeless generative rule and the unfolding of lived experience.](assets/The-Rule-Is-Timeless.png)
 
 ---
 
@@ -39,31 +39,33 @@ Baskaboo reads the relation `φ² − φ = 1` in reverse: as the birth of the un
 **Relation → Unit → Numbers → Frames → Story**  
 This relation does not need a single decimal digit. In Level A, to translate it into the world of numbers, we write the numerical footprint of φ:  
 **1.618033988749895…**  
-And it goes on without end. The relation is simple. Its numerical representation never ends. Could it be that part of the complexity we meet lies in the translation, not in the Source? In Level A, as a continued fraction — a fraction nested inside a fraction, again and again — the numerical footprint of φ is written simply as **1 + 1/(1 + 1/(1 + …))**: the simplest possible repeating rule, made of nothing but ones. And yet its decimal expansion never becomes periodic — it never settles into a repeating pattern.  
+And it goes on without end. The relation is simple. Its numerical representation never ends. Could it be that part of the complexity we meet lies in the translation, not in the Source? In Level A, the same numerical footprint can also be written as a continued fraction — a fraction nested inside a fraction, again and again — made of nothing but ones: **1 + 1/(1 + 1/(1 + …))**. And yet its decimal expansion never becomes periodic — it never settles into a repeating pattern.  
 
 **Complexity of representation does not imply complexity of mechanism.**  
 We have found a way to describe the whole of φ, the relation of Level B, with one symbol and a short rule. That solves the problem of describing it. It does not mean we have carried out every step the rule can produce. The same happens with a book on our shelf. We own it. That does not mean we have read it. It does not mean we have gained its knowledge. We may not even have opened it.  
 
 ***Owning a possibility is one thing. Realizing it is another.***  
-That is why we say: **the Creator does not know decimals.** This is not a lack of knowledge. It is a different way of being organized: it keeps the rule, not a warehouse of ready-made pages.
+That is why we say: **the Creator does not know decimals.** This is not a lack of knowledge. It is a different way of being organized: it keeps the rule, not a warehouse of ready-made pages. The Simulator / Source does not use numbers: numbers and the mathematics that describes them belong to the Simulation.
 
 ## 3. The gradual release
 
 The physicist Nicolas Gisin (2019, 2020, 2021) asks a fundamental question: How can a finite world contain infinite information? Why should we assume that every numerical quantity in physics exists from the start with infinite precision? A finite space holds finite information. Gisin (2019, 2020, 2021) explores descriptions in which information becomes determined gradually, as time unfolds. The future is not merely unknown. It may still be undetermined. Baskaboo asks the question from the opposite side:  
 ***If information is released as time passes, could its release be what creates time?***  
 In Baskaboo, the φ of Level B does not appear whole inside the Simulation. It is released into Level A, frame by frame:  
-**φ(n): 1 → 2 → 1.5 → 1.666… → 1.6 → 1.625…**  
+**φ(n): 1 → 1.6 → 1.61 → 1.618 → …**  
 There is only one rule:  
-**φ(n+1) = 1 + 1/φ(n)**  
-Each application of the rule produces a new mathematical footprint. Each new footprint comes closer to the numerical limit of φ in Level A. None ever reaches it.
+**The next frame keeps every digit already revealed and adds one new digit.**  
+The Source gives the command. The **Codec / Translator "="** sits below Level B, between Level B and Level A, and translates into whatever language it is asked for: as a number, digits from 0 to 9; as information, 0 and 1. The only purpose of the Codec is to produce a rhythm. It does not matter which digit comes next. It matters that there is always a next one. No digit is ever taken back. In Level A, over the course of the frames, the footprint of φ (Level B) approaches its limit only from below. No finite frame ever reaches it.
+
+This example writes Level A in decimal digits, with the ten digits we use every day. In Level A, the footprint of φ (Level B) never ends and never repeats, in any number base built on whole numbers: a number base is a way of writing numbers, for example with ten digits or with two. In the base φ of Bergman (1957), φ's own language, φ is written simply as 10: no next digit, no time. Time begins with translation. The language changes. The rhythm does not.
 
 ### The ball and the pump
 
-Imagine a ball being inflated by successive strokes of a pump. The **Codec** works like the skin of the ball. It holds the air inside, so that a classical world can exist: a deflated ball waiting for volume. The **rule φ(n+1) = 1 + 1/φ(n)** is the rhythm of the pump. Each stroke opens the next frame. The **φ-Remainder** — what is left over in each frame in Level A — measures how far each frame still is from the Source. Whether it also plays an active physical role in the Codec remains open. The **Player** holds the pump and fills the space inside with lived experience. The frame provides the space of the story. Experience gives it content.
+Imagine a ball being inflated by successive strokes of a pump. The **Codec** works like the skin of the ball. It holds the air inside, so that a classical world can exist: a deflated ball waiting for volume. The **gradual release of digits** is the rhythm of the pump: one digit, one frame. Each stroke opens the next frame. The **φ-Remainder** — what is left over in each frame in Level A — measures how far each frame still is from the Source. Whether it also plays an active physical role in the Codec remains open. The **Player** holds the pump and fills the space inside with lived experience. The frame provides the space of the story. Experience gives it content.
 
 ### Where Gisin and Baskaboo meet — and where they part
 
-Gisin (2021, §3.2) separates computation from the creation of genuinely new information. Of computable numbers — like the numerical footprint of φ in Level A — he writes: *"there is nothing creative; there is no creative dynamical time"*. Their rule fixes every next step. Running it takes successive steps, but it does not by itself create new information. Here lies the difference. Baskaboo separates the creation of the frame from the creation of experience. The frame has a rule. The experience inside the frame has a story. Gisin (2021) does not hand us the mechanism of Baskaboo. He helps us tell apart two processes that until now we treated as one. We do not yet need to decide whether φ, as a Level B relation unfolding in Level A, is the only irrational number that performs this function. First we need to understand the function.
+Gisin (2021, §3.2) separates computation from the creation of genuinely new information. Of computable numbers — like the numerical footprint of φ in Level A — he writes: *"there is nothing creative; there is no creative dynamical time"*. Their rule fixes every next step. Running it takes successive steps, but it does not by itself create new information. Here lies the difference. Baskaboo separates the creation of the frame from the creation of experience. The frame has a rule. The experience inside the frame has a story. Gisin (2021) does not hand us the mechanism of Baskaboo. He helps us tell apart two processes that until now we treated as one. What makes φ unique is its relation in Level B, **φ² = φ + 1**, not the way its footprint unfolds in Level A. Multiply it by itself, take itself away, and the unit remains.
 
 ## 4. Who is really playing?
 
@@ -73,10 +75,10 @@ In the simulations we build, the Player is biological. The Character is made of 
 | --- | --- |
 | **φ** | The Player (Level B) |
 | **φ²** | The Simulator / Source (Level B) |
-| **=** | The Codec / Translator |
+| **=** | The Codec / Translator (below Level B, between Level B and Level A) |
 | **φ(n) + 1** | The Simulation (Level A) |
 
-The Player never appears in person in the world of the Simulation. It exists inside the Character as φ(n), its finite footprint. The Character desires. Thinks. Chooses. Acts. The Character believes everything starts from within. The Character does not know that it is the Player who plays through them. This limit of perception is the **Lethe Gate** — the Gate of Forgetting. The Character does not need to know the Player in order to evolve toward it. In the rule **φ(n+1) = 1 + 1/φ(n)**, φ appears nowhere: each frame is computed only from the previous one, and yet the path leads steadily toward its limit, in Level A. **The destination is built into the rule.** Forgetting does not erase life. It hides the origin.  
+The Player never appears in person in the world of the Simulation. It exists inside the Character as φ(n), its finite footprint. The Character desires. Thinks. Chooses. Acts. The Character believes everything starts from within. The Character does not know that it is the Player who plays through them. This limit of perception is the **Lethe Gate** — the Gate of Forgetting. The Character does not need to know the Player in order to evolve toward it. The Codec keeps the digits already revealed and does not know the future digits, and yet, in Level A, the path leads toward the limit of φ(n), the numerical footprint of φ (Level B). **The destination is built into the rule.** Forgetting does not erase life. It hides the origin.  
 ***The Character remembers their life. Not who they are.***
 
 ## 5. The News Feed — The package of possibilities
@@ -87,7 +89,7 @@ A user opens their phone. Dozens of pieces of information appear. The user did n
 
 ---
 
-![The Next Frame — How Experience Shapes Possibility. In the proposed Baskaboo architecture, the Source (φ²) provides possibilities, the Player (φ) chooses, and the Character experiences reality through its two selves, φ(n) and 1. Simulation Memory (φ(n)+1, converging to φ+1) filters and returns new knowledge to the Source, shaping the next package of possibilities.](assets/The-Next-Frame.png)
+![The Next Frame — How Experience Shapes Possibility. Source φ²: Provides possibilities. → Player φ: Chooses. → Character: φ(n), Imprint of the Player; 1, Rendered Self. Lives the experience. → Simulation Memory φ(n) + 1, Limit: φ + 1. Filters and returns new knowledge. → Source φ²: Learns. → Next package of possibilities, back to the Source. Remember & Return.](assets/The-Next-Frame.png)
 
 ---
 
@@ -97,7 +99,7 @@ Two donuts. Same size. Same hole. Same place in the shop window. One lived one s
 
 ---
 
-![The Book That Writes Itself — Fixed Structure, Open Experience. Three successive frames, φ(n), φ(n+1) and φ(n+2), illustrate the distinction between structural evolution governed by a fixed mathematical rule and lived evolution shaped by the Player's choices and experiences.](assets/The-Book-That-Writes-Itself.png)
+![The Book That Writes Itself — Fixed Structure — Open Experience. Frame 1 φ(n), Frame 2 φ(n+1), Frame 3 φ(n+2): the same Character walks past a tree, meets another figure and sits watching the sun. Structural Evolution — The rule creates the frames. Lived Evolution — The Player shapes the story. The rule is written. The story is not.](assets/The-Book-That-Writes-Itself.png)
 
 ---
 
@@ -106,7 +108,7 @@ Two donuts. Same size. Same hole. Same place in the shop window. One lived one s
 | **Toward the Simulation** | Structure of the frame | Package of possibilities |
 | **Inside the Simulation** | φ(n) | Choice, action, experience |
 | **Return** | Reconstruction through the φ-Remainder | New, filtered knowledge |
-| **Evolution** | Fibonacci convergence | Lived Evolution |
+| **Evolution** | Gradual release of digits | Lived Evolution |
 
 ### The two roles of φ
 
@@ -117,21 +119,21 @@ In this cycle, the φ of Level B has two roles:
 
 ### The structural mechanism
 
-In Level A, where φ appears as its numerical limit, the φ-Remainder is the difference between that limit and the mathematical footprint of the frame:  
+In Level A, where φ (Level B) leaves its numerical footprint, the φ-Remainder is the difference between the limit of φ(n) and φ(n) itself:  
 **R(n) = φ − φ(n)**  
 Its evolution follows an exact law:  
-**R(n+1) = −R(n) / [φ · φ(n)]**  
-The minus sign creates the alternation: the footprint lands above the limit, then below, then above again. The denominator makes the gap shrink.  
-**Tic-Tac.**  
-The hole gets smaller. The rhythm stays.
+**R(n+1) = R(n) − d(n+1) / 10^(n+1)**  
+Here, in Level A written in decimal digits, d(n+1) is the next digit, and dividing by 10^(n+1) puts it in the next decimal place. The footprint approaches its limit only from below. The φ-Remainder stays positive and tends to zero. If the next digit is 0, a new frame opens and the remainder stays as it is.  
+**One digit. One frame.**  
+The hole shrinks overall. The rhythm stays.
 
 ### The experiential mechanism
 
-Inside every frame an experience is born. Its essence returns to the Source and helps shape the content of the next frame. It does not change the mathematical rule. It changes the story that unfolds through it. This is a new architectural hypothesis of Baskaboo. The mathematical mechanism of how experience returns has not yet been defined. The destination of the mathematical path is fixed. The experiential path stays open.
+Inside every frame an experience is born. Its essence returns to the Source and helps shape the content of the next frame. It does not change the mathematical rule. It changes the story that unfolds through it. This is a new architectural hypothesis of Baskaboo. The mathematical mechanism of how experience returns has not yet been defined. The destination of the mathematical path is fixed. The experiential path stays open. Take the four together — Energy, Matter, Space and Time. Their values approach **(φ, 1, 1², φ²)**, the limit of the path inside the Simulation. At Fulfilment the translation ends, and all of them are φ again in Level B.
 
 ### What is time?
 
-Every frame has its place in the succession: **n = 0, 1, 2, 3, 4…** The equation is algebraically reversible, yet the two directions behave completely differently. Forward, the distance from `φ` shrinks. Near the limit, each step reduces it by a factor of about `1/φ² ≈ 0.382` (in Level A, where `φ` appears as a numerical limit). Backward, the behavior is reversed. Near the limit, the deviation is multiplied by about `φ² ≈ 2.618`. A real mathematical asymmetry — but not yet proof of physical irreversibility. The quantity **φ(n) + 1**, the Simulation Memory, evolves differently: **2 → 3 → 2.5 → 2.666…** It oscillates and converges. It is not the time that has already passed. And there is lived experience, which does not yet have a mathematical description. The succession of frames is one thing. Time inside the frame is another. How they connect to measurable physical time remains to be defined.  
+Every frame has its place in the succession: **n = 0, 1, 2, 3, 4…** Each frame is one beat of the Codec's rhythm. Locally, where matter holds space bound, this beat reads as time. Globally, as space. In Level A, forward, the distance of φ(n) from the limit tends to zero. On paper, we can recover the previous frame by removing the last digit, but inside the Simulation no revealed digit is ever taken back. Simulation Memory only grows, so time has a direction. The quantity **φ(n) + 1**, the Simulation Memory, evolves differently in Level A: **2 → 2.6 → 2.61 → 2.618…** It approaches its limit from below and converges. It is not the time that has already passed. And there is lived experience, which does not yet have a mathematical description. The succession of frames is one thing. Time inside the frame is another. How they connect to measurable physical time remains to be defined.  
 *Perhaps time is the unfolding of a timeless relation.*
 
 ## 7. Remember & Return — What returns to the Source?
@@ -146,7 +148,7 @@ Gisin (2021, §3.3), in one of the finite-information models he explores, keeps 
 
 ***The Source remembers the past. The Player takes part in creating the future.***  
 *Wisdom is not the accumulation of information, but the extraction of its essence.*  
-φ(n) + 1 describes the mathematical structure of the Simulation Memory. Its content — the distillation of lived experience — comes from the life of the Simulation, and its mechanism remains to be explored. The succession of frames counts the steps of evolution. Baskaboo is exploring whether `φ(n) + 1` is linked to the time that is produced so that experience can be lived inside each frame. The succession of frames is one thing. Time inside the frame is another. How possibilities reach matter belongs to the next chapter: Physics.  
+In Level A, φ(n) + 1 defines the structure of the Simulation Memory. Its content — the distillation of lived experience — comes from the life of the Simulation, and its mechanism remains to be explored. The succession of frames counts the steps of evolution. Baskaboo is exploring whether `φ(n) + 1` is linked to the time that is produced so that experience can be lived inside each frame. The succession of frames is one thing. Time inside the frame is another. How possibilities reach matter belongs to the next chapter: Physics.  
 
 **Remember & Return.**
 
@@ -186,6 +188,7 @@ The Simulator offers the possibilities. The Player chooses. The Character lives.
 - Flavio Del Santo & Nicolas Gisin (2019), *Physics without Determinism: Alternative Interpretations of Classical Physics*, *Physical Review A* 100, 062107. [doi.org/10.1103/PhysRevA.100.062107](https://doi.org/10.1103/PhysRevA.100.062107)
 - Nicolas Gisin (2020; arXiv 2019), *Real Numbers Are the Hidden Variables of Classical Mechanics*, *Quantum Studies: Mathematics and Foundations* 7, 197–201. DOI: [10.1007/s40509-019-00211-8](https://doi.org/10.1007/s40509-019-00211-8)
 - Nicolas Gisin (2020), *Mathematical Languages Shape Our Understanding of Time in Physics*, *Nature Physics* 16, 114–116. [doi.org/10.1038/s41567-019-0748-5](https://doi.org/10.1038/s41567-019-0748-5)
+- George Bergman (1957), *A Number System with an Irrational Base*. [doi.org/10.2307/3029218](https://doi.org/10.2307/3029218)
 - Nicolas Gisin (2021), *Indeterminism in Physics and Intuitionistic Mathematics*, *Synthese* 199, 13345–13371, §3.2 & §3.3. [doi.org/10.1007/s11229-021-03378-z](https://doi.org/10.1007/s11229-021-03378-z)
 
 ---
@@ -195,3 +198,4 @@ The Simulator offers the possibilities. The Player chooses. The Character lives.
 *With contributions by Grok and ChatGPT · Reviewed by Claude*   
 
 **From Methoni with love 🩵** 
+
