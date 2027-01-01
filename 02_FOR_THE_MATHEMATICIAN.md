@@ -12,8 +12,6 @@
 
 For decades, physicists computed how particles collide with Feynman diagrams (1949): thousands of terms, hundreds of pages of algebra. In 2013, Arkani-Hamed and Trnka showed that, in a simplified theory of particles, the whole answer is the volume of a single geometric shape, the amplituhedron. More shapes followed: the cosmological polytope (2017) for the wavefunction of the universe, the cosmohedron (2024), and in 2025 a formulation in which particle scattering becomes "a beautifully simple counting problem", with no Feynman diagram in sight. The rules of space and time are not built into these shapes. They come out of them.
 
----
-
 This chapter faced the same choice. Its first version ran on Fibonacci: the Codec translated φ through the ratios of consecutive Fibonacci numbers, 1, 2, 1.5, 1.666…, 1.6… It was beautiful. The footprint swung above and below its limit, once from one side, once from the other: the Tic-Tac. Two mirrors composed into the Fibonacci rule. Cassini's identity (1680) held at every step.
 
 The rule itself was simple: add the last two numbers. What grew complex was everything built on top of it. The swing needed a meaning. The mirrors needed a role. Each piece asked for another piece, and the story began to bend around the mechanism instead of the mechanism serving the story.
@@ -61,7 +59,7 @@ The terms come from a world we all know: a video game.
 | **Frontend** | The side of the simulation that the Character interacts with. |
 | **Character** | The character inside the produced world. |
 | **Frame** | One frame: one distinct state, one step of the game. |
-| **Level B** | The world behind the limit of perception: the Simulator and the Codec. |
+| **Level B** | The pre-numerical / quantum realm: the Player and the Simulator. The Codec sits just below it, between Level B and Level A, still behind the limit of perception. |
 | **Level A** | The world the Character perceives: the Simulation. |
 
 In the game, the Player and the Character are not the same thing. And yet the Character moves by the Player's controller. Could the Character be an imprint of the Player that has forgotten who it is?
@@ -174,9 +172,9 @@ This is the transition **Player → Character**: the Player creates its simulati
 
 ---
 
-The diagram has three regions. Above them all stands **φ — The Player — the real self**.
-Below it spreads **Level B**: **φ² — The Simulator / Source — Backend** and **= — The Codec / Translator**, with the **Buffer / φ-Remainder (Player's Memory)**, the **(−) Cut & Gradual Release of Digits** and the **(+) Return**.
-A dashed line, the **Limit of Perception (Lethe Gate)**, separates Level B from **Level A**: **φ(n) + 1 — The Simulation — Rendered Reality / Frontend**, with its four components and the **Virtual Root (the loop that only seems to close)**.
+The diagram has three regions. At the top, **Level B** holds **φ — The Player — the real self** and **φ² — The Simulator / Source — Backend**.
+Just below Level B stands **= — The Codec / Translator**, with the **Buffer / φ-Remainder (Player's Memory)**, the **(−) Cut & Gradual Release of Digits** and the **(+) Return**.
+A dashed line, the **Limit of Perception (Lethe Gate)**, separates them from **Level A**: **φ(n) + 1 — The Simulation — Rendered Reality / Frontend**, with its four components and the **Virtual Root (the loop that only seems to close)**.
 At the bottom, **The φ-Remainder Shrinks** shows how the hole shrinks as the frames go by: Frame 1 → Frame 2 → Frame 3 → Frame n → Limit. And everything closes with **Remember & Return**.
 
 The twelve empty circles, four in the Simulator and eight in the Codec, are places waiting for their content, as in the Donut diagram.
@@ -354,7 +352,7 @@ There is also a second, simple calculation: the difference between two consecuti
 
 ## The Virtual Root — why the return is not a Reset
 
-In the shop window, the cycle of the Donut seems to close: every morning the Donut wakes and continues. The real return passes through the Lethe Gate and the Codec, in Level B.
+In the shop window, the cycle of the Donut seems to close: every morning the Donut wakes and continues. The real return passes through the Lethe Gate and the Codec, back to Level B.
 In the diagram, the dashed line that connects the Simulation Memory with the Imprint of the Player shows this apparent closing. It is called **Virtual Root**: the cycle as it appears from inside, which only seems to close. From outside, every return arrives at a new frame with one more digit revealed. The cycle is a spiral.
 
 ### The problem with the ordinary root
@@ -511,5 +509,4 @@ The four voices are presented in the book [*Pits, Mits, Klop and Laram*](https:/
 [← 01 — For Everyone: The Donut](01_FOR_EVERYONE.md) · 03 — For the Lab: The Physics →
 
 **From Methoni with love 🩵**
-
 
