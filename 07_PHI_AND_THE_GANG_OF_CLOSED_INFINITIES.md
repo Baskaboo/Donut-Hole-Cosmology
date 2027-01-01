@@ -238,26 +238,21 @@ Every press of the pump opens a new frame.
 
 **n = 0, 1, 2, 3…**
 
-When the digit 0 is revealed, we have a press of the pump with no new air, the **still frame**. The position of the still frames depends on the number base, that is, on the way we write numbers: with ten digits, as we do, or with two, as computers do. In binary, still frames are inevitable: with only two digits, 0 and 1, a φ without zeros would consist only of ones, that is, the number 2.
+It does not matter which digit comes next. It matters that there is always a next one. φ's footprint never ends and never repeats, in any number base built on whole numbers: in ten digits, in two, in sixty. The Codec translates into whatever language it is asked for: as a number, digits from 0 to 9; as information, 0 and 1. The language changes. The rhythm does not.
 
-In our decimal system, in Level A, the first still frame falls at the fourth decimal of 1.6180339….
-
-The frame advances. The numerical value remains the same. The revelation continues.
-
-In the base φ of Bergman (1957), φ's own language, φ is written simply as 10: two digits, no infinity. Infinity appears only when we translate it into our language. Which numerical language does the Codec really use?
+In the base φ of Bergman (1957), φ's own language, φ is written simply as 10: two digits, no infinity. Infinity appears only when we translate it into our language. In φ's own language there is no next digit, and so no time. Time begins with translation. Which numerical language does the Codec use? The one it is asked for.
 
 Within each frame, Energy inflates Matter and spreads it into Space. The process leaves information behind. Its events acquire a history.
 
 n counts the steps. In Level A, φ(n) is the numerical footprint. The physical rate of execution is a separate quantity, which we are looking for. φ(n) + 1 expresses the combination of Energy and Matter. Simulation Memory gets its content from what actually happens.
 
-Every digit the Codec reveals in Level A is never taken back.
-Simulation Memory only grows, so time has a direction and is not just a flow.
+No digit the Codec reveals in Level A is ever taken back. Simulation Memory only grows, so time has a direction and is not just a flow.
 
 The rule is one. The digits appear one by one. Their number is time. Their history is Simulation Memory.
 
 Time does not measure what happens. It measures how much of the Source has been revealed.
 
-**Time is the memory of Energy unfolding Matter into Space.**
+Time is the memory of Energy unfolding Matter into Space.
 
 ---
 
