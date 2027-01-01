@@ -8,13 +8,9 @@
 
 ![The value of mathematics is inversely proportional to its complexity.](assets/The-Value-Of-Mathematics.png)
 
-One of the Simulation's traps: we admire the complexity of mathematics as art, when it is a tool, a code waiting to be deciphered.
+*One of the Simulation's traps: we admire the complexity of mathematics as art, when it is a tool, a code waiting to be deciphered.*
 
 For decades, physicists computed how particles collide with Feynman diagrams (1949): thousands of terms, hundreds of pages of algebra. In 2013, Arkani-Hamed and Trnka showed that, in a simplified theory of particles, the whole answer is the volume of a single geometric shape, the amplituhedron. More shapes followed: the cosmological polytope (2017) for the wavefunction of the universe, the cosmohedron (2024), and in 2025 a formulation in which particle scattering becomes "a beautifully simple counting problem", with no Feynman diagram in sight. The rules of space and time are not built into these shapes. They come out of them.
-
----
-
-!["Reading Key — φ is not a number In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It is the generator of numbers. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A."](assets/Phi-is-not-a-Number.png)
 
 ---
 
@@ -24,7 +20,11 @@ The rule itself was simple: add the last two numbers. What grew complex was ever
 
 So we chose simplicity over charm. The Codec now releases φ's footprint one digit at a time: 1, 1.6, 1.61, 1.618… Each digit is a frame. There is always a next one, and none is ever taken back. We lost the swing and the mathematical showpieces. We kept what the story needs: an approach that never arrives, and a rhythm that exists in every language. φ's uniqueness did not disappear. It moved from the unfolding to the relation itself: φ² = φ + 1. Multiply it by itself, take itself away, and the unit remains.
 
-We lost a showpiece. We kept the story.
+**We lost a showpiece. We kept the story.**
+
+---
+
+!["Reading Key — φ is not a number In Baskaboo, φ belongs to Level B (the pre-numerical / quantum realm). It is not a number. It is the generator of numbers. It appears as a number only in Level A, and only after passing through translation (the Codec). There, it appears as the numerical footprint of the relation φ² = φ + 1. Reading φ directly as 1.618… collapses Level B into Level A."](assets/Phi-is-not-a-Number.png)
 
 ---
 
